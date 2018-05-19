@@ -1,0 +1,1317 @@
+The following is a programmatically generated representation of all the comments posted to disqus as of 2018-05-19 06:04 MST.
+
+<blockquote>
+''2018-05-18 at 8:17pm UTC, brucealmighty114 wrote:''
+<p>Hello Everyone, special thanks to @bemasher:disqus for this amazing software.<br>I am trying to read my electricity, gas and water meters, but after a lot of tries and retries, there is no data that corresponds to my meters. i think none of my meters are not supported, so posting here as a last option before i close the project.</p><p>Electric : FCC ID : <a href="https://fccid.io/ROV-CLTR900M" rel="nofollow noopener" title="https://fccid.io/ROV-CLTR900M">https://fccid.io/ROV-CLTR900M</a> , picture attached<br>gas : <a href="https://fccid.io/R7PEG0R3S2" rel="nofollow noopener" title="https://fccid.io/R7PEG0R3S2">https://fccid.io/R7PEG0R3S2</a> , picture attached<br>Water : Sensus iperl (could not locate FCC ID). picture attached</p><p><a href="https://uploads.disquscdn.com/images/e1db06ed0af8915c5bc55bc4eec2e749a24272a7d790aa5a199f51c13d4d772c.jpg" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/e1db06ed0af8915c5bc55bc4eec2e749a24272a7d790aa5a199f51c13d4d772c.jpg">https://uploads.disquscdn.c...</a><a href="https://uploads.disquscdn.com/images/24a915f8690d6a6d3af55947e8d9925f40fb238e0bf70bd14d21c310e516ac62.jpg" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/24a915f8690d6a6d3af55947e8d9925f40fb238e0bf70bd14d21c310e516ac62.jpg">https://uploads.disquscdn.c...</a><a href="https://uploads.disquscdn.com/images/3c70c55b5b7d403d50a14d39b48a3a1d7a8bffc8c3deb33c666f1644f0b43620.jpg" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/3c70c55b5b7d403d50a14d39b48a3a1d7a8bffc8c3deb33c666f1644f0b43620.jpg">https://uploads.disquscdn.c...</a></p><p>Any pointers are highly appreciated.</p>
+<blockquote>
+''2018-05-19 at 3:32am UTC, bemasher wrote:''
+<p>None of those meters have labels indicating that they transmit ERT messages, sorry.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-05-17 at 3:10am UTC, disqus_G1jsSmDkkq wrote:''
+<p>Hello ... I just set up my RTL-SDR Dongle and was able to complete the install of RTLAMR. This is great.  Will I be able to read my power meter .. pic posted. I am able to capture data from what appears to be water meters(Type = 13). Type 13 is all I see</p><p><a href="https://uploads.disquscdn.com/images/e6da5b0f86418362883931db4fb290066a86db61c20fa8f6cb07bd1581e5baa0.png" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/e6da5b0f86418362883931db4fb290066a86db61c20fa8f6cb07bd1581e5baa0.png">https://uploads.disquscdn.c...</a>  A</p>
+<blockquote>
+''2018-05-17 at 3:16am UTC, bemasher wrote:''
+<p>Unless you can provide a photo of your meter's FCC label, I can't really tell from that, I would guess no.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-05-11 at 9:47pm UTC, brucealmighty114 wrote:''
+<p><nowiki>[Comment Deleted]</nowiki></p>
+
+</blockquote>
+
+<blockquote>
+''2018-05-01 at 2:02am UTC, bill_wetzel wrote:''
+<p>Doug, My water meter was just replaced today with a Neptune/R900. I fired up rtlamr and it works perfectly, capturing transmissions from mine and several neighbors. And so I would like to integrate water-consumption logging with my existing gas-consumption logging on one RPi. Is there any way for rtlamr to toggle between two different meter protocols short of running it in one-shot mode, that is, capturing one reading for water, one for gas, etc.?</p>
+<blockquote>
+''2018-05-01 at 2:46am UTC, bemasher wrote:''
+<p>rtlamr does not currently support concurrent decoding of multiple protocols and in any case an RPi's CPU is not likely powerful enough to decode R900 simultaneously with any of the ERT message types. The R900 protocol is more resource intensive than the ERT protocol. I've been considering how best to handle concurrent use of multiple protocols but haven't had much time for implementation.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-03-30 at 7:34pm UTC, sachabernstein wrote:''
+<p>Is there any hope of receiving the data from a Tantalus TC-1216?</p>
+<blockquote>
+''2018-03-30 at 11:52pm UTC, bemasher wrote:''
+<p>Can you provide a photo of the face of the meter and it's FCC ID?</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-03-13 at 5:43am UTC, MaxFun2 wrote:''
+<p>I'm trying to run rtlamr on a windows 10 computer and it can not find the usb sdr, yet SDRsharp has no problem running the sdr. The error message seams to indicate the rtlamr thinks the sdr is a tcp device.</p><p>18:21:37.761299<br>main.go:59: Error connecting to spectrum server: dial tcp 127.0.0.1connectex:<br>No connection could be made because the target machine actively refused it.</p><p>Any suggestions</p>
+<blockquote>
+''2018-03-13 at 11:23pm UTC, bemasher wrote:''
+<p>Please read the documentation.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-01-22 at 9:42am UTC, disqus_jwAASiwnHc wrote:''
+<p>Do you have any idea how to make this work with CellNet counters circa 2002? I cant get it to work out of the box and some googling suggests they are using quadrature modulation and that's about the only technical info I could find. Maybe at least someone knows what protocoI I should be looking at?</p>
+<blockquote>
+''2018-01-23 at 2:05am UTC, bemasher wrote:''
+<p>To my knowledge CellNet uses FSK modulation and will not be supported by rtlamr.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-01-20 at 10:43pm UTC, disqus_PPmF30Fnum wrote:''
+<p>Hello,</p><p>I am from Austin, Texas area. I moved into a 2016 home and they surely have a smart meter. I'm trying to read the meter using RTL2832U &amp; R820T2-Based Software Defined Radio.</p><p>System setup:<br>Ubuntu 16.04 LTS<br>1. go get <a href="http://github.com/bemasher/rtlamr" rel="nofollow noopener" title="github.com/bemasher/rtlamr">github.com/bemasher/rtlamr</a> - worked successfully<br>2. sudo apt-get install rtl-sdr - installed successfully<br>3. Terminal A - rtl_tcp<br>4. Terminal B - rtlamr with options as shown in image below:<br><a href="https://uploads.disquscdn.com/images/d84d8d8eed13bc533cd935f4cf8df497e5870dc6db6f8817124f7367d5d4a674.png" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/d84d8d8eed13bc533cd935f4cf8df497e5870dc6db6f8817124f7367d5d4a674.png">https://uploads.disquscdn.c...</a><a href="https://uploads.disquscdn.com/images/ad5d227fd6eb88ecadb7872846dc6be8627f17a5504a71f1356d0d03e1646fd2.png" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/ad5d227fd6eb88ecadb7872846dc6be8627f17a5504a71f1356d0d03e1646fd2.png">https://uploads.disquscdn.c...</a></p><p>What am I doing wrong here ?<br>Why am I not seeing any output of any meter reading?</p>
+<blockquote>
+''2018-01-21 at 12:26am UTC, bemasher wrote:''
+<p>First, you'll need to identify your meter and determine whether it is ERT compatible or not. If you can provide a photo of the face of your meter I can help you identify it.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2018-01-15 at 9:07pm UTC, ElmerFudd666 wrote:''
+<p>This project is really cool!</p><p>Since I do have successfully used a RTL-2832U dongle for a long tiime *and* since last<br>week got a Smart Meter installed in my apartment, I'm interested in checking my own consumption live-on-the-air.</p><p>The make of this Smart-meter box is "Nuri Telecom" transmitting in the 870 - 875 MHz band using<br>narrow band FM as far I can see in SDR-Sharp. <br>Ref: <a href="https://photos.google.com/search/_tra_/photo/AF1QipM54FaJD4bd_C1EefpfTePyYAvivaH69GyRtS8F" rel="nofollow noopener" title="https://photos.google.com/search/_tra_/photo/AF1QipM54FaJD4bd_C1EefpfTePyYAvivaH69GyRtS8F">https://photos.google.com/s...</a></p><p>I wonder if someone knows if the Nuri protocol is somewhat compatible with RtlAmr.</p>
+
+</blockquote>
+
+<blockquote>
+''2018-01-10 at 8:53pm UTC, bill_wetzel wrote:''
+<p>Doug,</p><p>Please disregard my prior question concerning the requirement for a network connection. I'm afraid that problem was of my own doing.</p>
+
+</blockquote>
+
+<blockquote>
+''2018-01-10 at 12:35am UTC, bill_wetzel wrote:''
+<p>Doug,</p><p>One more question. Is there any reason why rtlamr or rtl_tcp requires a network connection for purely local use? I start rtl_tcp with subprocess.Popen() but communicate no further with it. After a five-second delay I start rtlamr, also with subprocess.Popen(), and then read from it via the resulting pipe. If I subsequently disconnect the Ethernet line from the RPi then something craps out (I'll have more information on just what after a few more tests). I have try/except logic around the communications with the server along with substantive logging but nothing is reported. And so I'm wondering if there is something in rtlamr or rtl_tcp that also depends on a network connection and the loss of the connection may cause a failure.</p><p>Thanks,<br>Bill</p>
+
+</blockquote>
+
+<blockquote>
+''2018-01-10 at 12:06am UTC, bill_wetzel wrote:''
+<p>Doug,</p><p>I should add that my system for logging gas consumption has been humming along perfectly for over two years, probably since September of 2015. I capture readings with a RPi and send the reading to an external virtual private server running apache for web access. It has been especially interesting watching gas consumption here in the Northeast (coastal New Jersey) where we had a couple of nights with single-digit temps.</p><p>Bill</p>
+
+</blockquote>
+
+<blockquote>
+''2018-01-09 at 11:55pm UTC, bill_wetzel wrote:''
+<p>Doug,</p><p>I just upgraded to the latest version, replacing a version I installed in late December of 2016, that is, a little over a year ago. On a Raspberry Pi 2 Model B I'm now seeing processor utilization by rtlamr  in the range of 82% to 84% (as reported by top(1)). Prior to upgrading I was seeing equivalent data in the 74% to 75% range. Is there some reason why processor utilization would be up between December, 2016, and now? The previous time I upgraded (if I remember correctly, it has been a while and I don't remember the date but likely over two years ago) processor utilization dropped from almost 100% down to the 75% range. I specifically upgraded now hoping that it would go down further with ongoing refinements of the code but that appears not to be the case.</p><p>I'm thinking of reverting back to the version from a year ago. Are there any reasons NOT to do that?</p><p>Thanks,<br>Bill</p>
+<blockquote>
+''2018-01-11 at 5:47am UTC, bemasher wrote:''
+<p>There may be some undocumented performance behaviors related to cross-compilation for ARM. I would recommend building from source if at all possible directly on the rpi. There are a decent number of bug fixes and performance improvements made between your last version and the current but there should not be any fundamental differences in actual behavior.</p>
+
+</blockquote><blockquote>
+''2018-01-30 at 10:35pm UTC, Anonymous wrote:''
+<p>Can you please tell me how you installed this wonderful program on raspberry pi 3.  I am running it in windows 10 with Ubuntu and have no issues.  Just cannot figure out how to run it on the Pi3</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-12-09 at 9:23pm UTC, oobx wrote:''
+<p>First of all, I haven't done much with arduino, though I have a few.  I have tinkered a little with with the ESP8266 and Raspberry Pi.  But, I'm not good at any of them.  I do know Linux and have my technician's ham license.</p><p>AFAICT, I have an R450i tranceiver on my utility-provided Neptune water meter.  I think it would transmit on the 450Mhz (maybe 450-470Mhz) licensed band.  Do you think the R900 MSG_TYPE would work if I could somehow get a 450Mhz receiver?  Do you think a plain old 433Mhz tranceiver kit will be able to listen on the 450Mhz frequency?</p><p>Am I in the right place to start digging?  What should I look into next?</p><p>Thanks for working on this project and for any hints!</p>
+<blockquote>
+''2017-12-10 at 6:35am UTC, bemasher wrote:''
+<p>rtl-sdr compatible dongles are capable of receiving in that range of frequency, you shouldn't need any special hardware to see if rtlamr will work there. It is unlikely you will be able to read messages from this meter because it is configurable over the air. I would expect that meters with two-way communication likely use an encrypted protocol.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-11-15 at 3:32pm UTC, disqus_8AOJEWiIsj wrote:''
+<p>Hi everyone. First time posting here. Found Bemasher's great work a few days ago and have been trying to utilize it since then. I've received a few SCM messages, but that's about it after hours of running. I'm sure I'll get it figured out, but in the mean time can someone explain how to install the hackrf from here: <a href="https://github.com/bemasher/hackrf" rel="nofollow noopener" title="https://github.com/bemasher/hackrf">https://github.com/bemasher...</a> ? I think my rtlsdr dongle is not working very well and I do have a hackrf. I've ordered another rtlsdr dongle as well. I have rtlamr working on both Linux Ubuntu and a Windows 10 machine.  Thanks for any help !!</p><p>Arion</p>
+<blockquote>
+''2017-11-16 at 1:13am UTC, bemasher wrote:''
+<p>At the moment, rtlamr does not support HackRF. That library is purely a binding for libhackrf. Rtlamr only supports use of rtl_tcp and other programs that implement the same protocol. Your HackRF is not likely to perform any better than an rtl-sdr dongle will.</p><p>I have an unpublished implementation of rtl_tcp's protocol for hackrf and a native go replacement for libhackrf. However, if I make it available, you and anyone else that acquires the code is entirely on their own for using and supporting it. Especially considering that it has received very little testing and I am no USB expert.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-11-10 at 3:40pm UTC, disqus_BqZImOrT4j wrote:''
+<p>Hi all - getting back around to tinkering with this for the first time in awhile.  I'm picking up my itron electric meter just fine but really interested in getting at my water meter data if possible, as our consumption has us scratching our head right now.  I seem to have a piggy back module on my water meter labeled MSW-NODE3-03 SM6-MiNODE-WATER3 and in doing some digging, came across this link -&gt; <a href="https://fccid.io/SM6-MINODE-WATER3" rel="nofollow noopener" title="https://fccid.io/SM6-MINODE-WATER3">https://fccid.io/SM6-MINODE...</a> for Mueller Systems, LLC Automatic Water Metering.</p><p>On there it shows that it broadcasts over Freq 902.5-927 MHz so was hoping there would be a way to get at that with RTLAMR.</p><p>Anyone have success with this, or tips on things to try based on the data from the FCC site?</p><p>Thanks!</p>
+<blockquote>
+''2017-11-11 at 7:04am UTC, bemasher wrote:''
+<p>Just from the test report, it sounds like it is not necessarily transmitting all the time, they mention data channels and hailing channels, like it would need to be woken up by the utility, which would follow given that frequently water meters have sealed batteries that are intended to last the lifetime of the device. It is unlikely that rtlamr will ever have support for their protocol.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-11-06 at 1:54pm UTC, zeroacuracy wrote:''
+<p>Hello, I just found out about this software, it is fascinating for me and I did not realize how vulnerable everyone is. Me and a professor of mine is trying to figure this out to perform a study on it. I have no experience on this kind of things, could you let me know where is the main place to look at the received device's signal?</p>
+<blockquote>
+''2017-11-07 at 1:18am UTC, bemasher wrote:''
+<p>That depends entirely on what information you're interested in.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-10-12 at 12:48am UTC, disqus_J8nJAZaLNp wrote:''
+<p>I have a Neptune R900 meter and seem to receive messages from that no problem.<br>I'm more interested in receiving data from my Itron 100G DLS gas meter.</p><p>I've tried msgtype=idm, scm and scm+ and setting the center frequency to 915Mhz but I get no messages. Am I missing something? I suppose perhaps my meter is not transmitting these although it sounds like it should be ERT SCM+.</p><p>Thanks.</p>
+<blockquote>
+''2017-10-12 at 1:04am UTC, bemasher wrote:''
+<p>Depending on how your utility has provisioned your meter, it may be operating in wake-up mode, which requires a message to be sent from the utility truck driving by before it'll transmit anything.</p><p>How long have you been listening for messages from your meter? I'd try at least a couple hours with each message type beginning with SCM and SCM+.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-10-05 at 1:21am UTC, grzeko wrote:''
+<p>I have no idea what am I doing wrong. Despite of all of the potential msgtypes, three different rtl2832u's I am not getting anything. I do live in California. My meters are:<br>For water: Neptune H65N T-10<br>For gas: PG&amp;E ACLARA smart meter. PG&amp;E’s gas SmartMeters™ operate in the 450-470 MHz frequency-band.<br>For electricity: Focus AXR P&amp;GE smart meter, FCC-ID: OWS-NIC514 (currently paired via rainforest eagle using zigbee, so I do have the data). PG&amp;E’s electric SmartMeters™ operate in the 902-928 MHz frequency-band.</p><p>I've tried all possible combination of msgtypes, with various frequencies. I do see signal using gqrx, around 915MHz every couple of seconds, but cannot decode anything. Am I doing something wrong? or just completely out of luck and rtlamr doesn't support anything I've mentioned above?</p>
+<blockquote>
+''2017-10-05 at 1:45am UTC, bemasher wrote:''
+<p>Your Neptune water meter has support depending on the transceiver it's paired with. If the r900 protocols don't work, you're out of luck with rtlamr.</p><p>Silver Spring Networks transceivers are not supported. I've never heard of PG&amp;E ACLARA gas meters, so also out of luck there.</p>
+
+</blockquote><blockquote>
+''2017-12-16 at 5:48pm UTC, disqus_HgL9uFuMUO wrote:''
+<p>Appalachian Power just replaced my meter last month with an Aclara meter! Everything was working great with @bemasher:disqus's project and now mine isn't working at all. If anyone has any good links for projects to get these meters working with rtlsdr, please let me know!</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-10-04 at 2:18pm UTC, chaplijt wrote:''
+<p>AQUA NC the water company has started to deploy ITRON 100W+   water meters in hte area. THe current RTLAMR does not seem to read them. Here is a link t the spec sheet for them =&gt; <a href="http://www.wolseleywaterworks.com/_product_pdf/meter-reading/100w.pdf" rel="nofollow noopener" title="http://www.wolseleywaterworks.com/_product_pdf/meter-reading/100w.pdf">http://www.wolseleywaterwor...</a>.</p><p>HAve you had any experience with them?  Looks like htere is possibility of encoding.  Is thre a way I could capture a transmission of it's data stream from a nearby meter?</p><p>thnkas</p><p>john</p>
+<blockquote>
+''2017-10-04 at 11:26pm UTC, bemasher wrote:''
+<p>I've known a few people with them, but none were provisioned (i don't believe) to transmit NIM's. According to the pdf you linked they transmit SCM+'s every minute and a NIM every 6 minutes.</p><p>To begin with try: rtlamr -msgtype=scm+</p><p>If your meter isn't transmitting SCM+, we can look at doing some data captures for NIM, since it should be a new message type I could add to rtlamr, I've just never been able to get any actual sample data to work with.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-09-27 at 1:43am UTC, davidiwatsuki wrote:''
+<p>Thanks bemasher! So happy to have found this project and to see all the useful comments that got me up and running. Here's my blog-post on what I needed to do: <br><a href="http://dfdm-consulting.blogspot.com/2017/09/reading-consumption-data-from-smart.html" rel="nofollow noopener" title="http://dfdm-consulting.blogspot.com/2017/09/reading-consumption-data-from-smart.html">http://dfdm-consulting.blog...</a></p>
+
+</blockquote>
+
+<blockquote>
+''2017-08-09 at 8:24pm UTC, adam_callis wrote:''
+<p>Ok, so another question.. Today Duke replaced my C1SR with an Elster A3R meter (since I needed a "net meter")</p><p>I see someone else has done a GNU Radio Companion file (<a href="http://www.rtl-sdr.com/elster-r2s-smart-meters-gnu-radio-decoder/)" rel="nofollow noopener" title="http://www.rtl-sdr.com/elster-r2s-smart-meters-gnu-radio-decoder/)">http://www.rtl-sdr.com/elst...</a>, but that doesn't help my raspberry pi that I keep running in the corner without any GNU Radio interface.. So I am curious if you have any plans to incorporate it into rtlamr?</p>
+<blockquote>
+''2017-08-09 at 11:23pm UTC, bemasher wrote:''
+<p>According to this: <a href="https://www.elstersolutions.com/assets/products/products_elster_files/DS421025E.pdf" rel="nofollow noopener" title="https://www.elstersolutions.com/assets/products/products_elster_files/DS421025E.pdf">https://www.elstersolutions...</a></p><p>That project won't support your meter either. None of the network modules or partner modules currently have rtlamr support. Both the Sensus and Silver Spring Networks modules use protocols that are not well documented or are encrypted.</p>
+
+</blockquote><blockquote>
+''2017-08-09 at 11:23pm UTC, bemasher wrote:''
+<p>There is however, an optical port if you'd like to get one of the many pulse readers.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-08-07 at 2:27pm UTC, adam_callis wrote:''
+<p>Good Morning,<br>I have been playing with the rtlamr for the last few weeks on a couple of different raspberry pi's. <br>Most recently I got it installed and working on a PI Zero W using one of the standard SDR Dongles.</p><p>I am trying to get the data out to a influxdb that I can then use grafana to chart more accurately for me.</p><p>For electric meters, this is actually not all that hard given the IDM messages that come every 5 minutes and your posts below regarding the scripts to get it into Infux are quite helpful.</p><p>The challenge I am having is the Gas Meter which doesn't beacon any IDM messages, just SCM so I don't get an easy way to know the "difference" unless I do a more complicated query to get the delta from last known usage point.</p><p>Curious if you have already solved this or if it would be helpful for me to complete figuring it out.</p><p>Also,<br>I assume (probably wrongly) that the reason you cannot decode SCM and IDM at the same time is you are looking for a different preamble to decode.</p><p>Given more CPU capability, couldn't we look for multiple types of encoding in the stream at the same time?</p><p>Thanks,<br>Adam</p>
+<blockquote>
+''2017-08-07 at 11:48pm UTC, bemasher wrote:''
+<p>The primary complication with determining differential commodity usage from SCM alone is that in general meters transmit at different rates than they update the consumption values they're transmitting so it's difficult to tell the difference between no usage and repeated messages. You can get coarse differential usage from SCM by listening on a single channel with a short symbol length (like 8) that limits the receivable bandwidth to just the single channel then depending on your meter, you'll receive a message every ~25 minutes.</p><p>Rtlamr doesn't support multiple protocols per instance due to some design decisions early on that sacrificed modularity for performance. Currently, protocols are specific configurations of a decoder that pre-allocates all of the buffers it will need during it's lifetime based on the preamble and message length. With enough resources rtlamr could theoretically chain together multiple decoders or run them in tandem, consuming the same stream of samples. That would redundantly calculate demodulation as it is the same in all decoders. It would also redundantly apply a matched filter depending on the protocols used: all of the ERT protocols share the same filter, the r900 protocols share a set of filters. It would also redundantly perform preamble searching depending on the protocols: SCM is one, SCM+ and IDM share one, the r900 protocols share a preamble.</p><p>One solution I'm tempted to implement is a multiplexed proxy for rtl_tcp, it would be simpler than modifying rtlamr to allow chaining since multiple rtlamr instances could connect to the same multiplexed rtl_tcp. One issue here is which client to listen to when it comes to setting various attributes of the radio like sample rate, center frequency and gain. Most of the protocols operate at the same data rate, so that's not a significant issue. Choosing a master from the listeners limits the remaining listeners to only those that share the same settings for the radio like sample rate.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-08-02 at 10:42pm UTC, disqus_LYLqxre6bf wrote:''
+<p>is there a way now to display the data from the meter and maybe with a few values added have it show me daily weekly monthly yearly cost of power usage on maybe a nice wall display?? i would be willing to test such things outs ( I am Just not a programer) i do harware :)</p>
+<blockquote>
+''2017-08-03 at 12:10am UTC, bemasher wrote:''
+<p>Have a look at this comment. Using grafana you can display just about anything you want about your data including the totals you're looking for.</p><p><a href="http://bemasher.net/rtlamr/#comment-3328266516" rel="nofollow noopener" title="http://bemasher.net/rtlamr/#comment-3328266516">http://bemasher.net/rtlamr/...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-07-24 at 9:10pm UTC, bradbortree wrote:''
+<p>I have an Itron 100WRD water meter working with SCM+.  It seems the Consumption value reported by rtlamr is in tens of gallons but only changes every 50 gallons, e.g. 650 for a while, then 655, then 660, etc.for 6500-6549, 6550-6599, and 6600-6649 gallons  The actual meter the endpoint is connected to has a numbered readout for tens of gallons (e.g. 652 for 6520-6529.9 gallons) and a spinning dial for the final gallon digit (or as precisely as you care to read it).  Is the 50 gallon resolution a limitation of the SCM+ protocol, or is my meter likely configured to update the endpoint every 50 gallons?  Is this a common scenario?</p>
+<blockquote>
+''2017-07-26 at 2:15am UTC, bemasher wrote:''
+<p>It's likely that it's just a product of your particular meter/transceiver combination. Many water meters are only retrofitted with transceivers like the 100W and all of it's various flavors. That's probably as accurate as you're going to get in most cases due to billing frequency. For most of Itron's power meters, they transmit and update register values at different rates. For example: my particular centron transmits a message every ~30 seconds and only updates values every 5 minutes.</p><p>If you'd be willing to record some sample packets that I could take a look at, your meter may be transmitting network interval messages which are essentially the Itron 100W flavor of the interval data message used elsewhere in the ERT protocol. The NIM contains differential measurements that make it easier to get a complete history of water usage even if you only get one message every 2-3 hours. I've been looking to write a decoder for NIM but haven't been able to find anyone with Itron 100W's in the wild that were provisioned to transmit them.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-07-12 at 4:00am UTC, andrewschimandle wrote:''
+<p>system configuration:<br>Raspberry Pi zero W<br>Raspian Jessie<br>Question:<br>Rtlamr is consuming approximately 70% of the system resources while running. Does anyone know how to reduce the footprint of the rtlamr process? follwoing is the command i am issuing<br>./rtlamr -centerfreq=916000000 -format=csv &gt;&gt; output.csv</p>
+<blockquote>
+''2017-07-12 at 5:34am UTC, bemasher wrote:''
+<p>Keep in mind that the RPi Zero is a very low-power system. The original design requirement was that rtlamr be capable of running at full bandwidth on an original raspberry pi, which it does, but it was never intended to run side-by-side with any other processes given how resource-intensive DSP operations can be.</p><p>Your only option is to use a shorter symbollength with -symbollength, but doing so will limit your received bandwidth (fewer channels). See the table of valid symbol lengths in the help file: <a href="https://github.com/bemasher/rtlamr/blob/master/help.md" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/blob/master/help.md">https://github.com/bemasher...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-07-09 at 3:09am UTC, disqus_AzaHUd83Oh wrote:''
+<p>Hi, first time poster here. The old electromechanical electric meter was swapped by Illinois' ComEd several weeks ago. Model number I-210+c by GE, FCC ID: OWS-NIC714. Fired up the rtlamr tuned to 915 MHz, but no meaningful output is present. Gqrx when tuned to the same center frequency detects audible 'chirps'. Also, the command "rtl_sdr -f 915000000 -s 2400000 sample.bin" generated the file that I imported to audacity and was able to see/hear the 'chirps'. Is the meter compatible with rtlamr? Any way to decode the existing bin file? Pic of the meter attached for reference. TIA! <a href="https://uploads.disquscdn.com/images/1b5b7eff80084d27b87ddb228a4c0af8e8192751cceb102c28bbd9b4d92e6525.jpg" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/1b5b7eff80084d27b87ddb228a4c0af8e8192751cceb102c28bbd9b4d92e6525.jpg">https://uploads.disquscdn.c...</a></p>
+<blockquote>
+''2017-07-09 at 6:08am UTC, bemasher wrote:''
+<p>Bad news, you've got a Silver Spring Networks transceiver, they are not rtlamr compatible.</p>
+
+</blockquote><blockquote>
+''2017-07-09 at 6:10am UTC, bemasher wrote:''
+<p>If you'd be willing to part with the sample file you recorded, I could take a look at it though.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-07-09 at 1:37am UTC, cbmeixell wrote:''
+<p>Hello, I just started messing with this and would like to thank you for your work and support here.  I appear to be having a similar issue as Andrew W.  Everything appears to be talking and I seem to be getting messages from everyone's meter on my street.  But I have no way of determining which one is mine or if what rtlamr is parsing is correct.  I have converted every s/n I could find on the meter from hex to dec and nothing seems to line up with the IDs I am getting.  No messages come in on scm and idm.  I do get messages on scm+, r900, and r900bcd though.  Thoughts?  Please forgive my ignorance here and thank you in advance.</p><p>The meter I have is a Landis+Gyr Technology, Inc. Gridstream RF Enhanced Integrated Focus AX Meter FCC ID R7PEG1R1S2.  I noticed that this one was not listed on the "ERT Compatible Meters" page.  Although there are other Landis+Gyr meters present.</p>
+<blockquote>
+''2017-07-09 at 1:42am UTC, bemasher wrote:''
+<p>Your meter uses Gridstream RF which is not ERT compatible. It's likely that you have a gas or water meter that is transmitting SCM+ packets, but you won't be able to monitor power with rtlamr.</p>
+
+</blockquote><blockquote>
+''2018-01-28 at 4:14am UTC, htroid wrote:''
+<p><a href="https://fccid.io/R7PEG1R1S2" rel="nofollow noopener" title="https://fccid.io/R7PEG1R1S2">https://fccid.io/R7PEG1R1S2</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-07-05 at 6:34pm UTC, andrewcrelin wrote:''
+<p>Can this be utilized to monitor any smart meter that sends out radio frequencies?</p>
+<blockquote>
+''2017-07-09 at 1:39am UTC, bemasher wrote:''
+<p>A specific protocol some smart meters use, yes.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-06-26 at 5:44pm UTC, hyteckit wrote:''
+<p>I've been monitoring my network and see that rtlamr has received around 80GB of network data.  Wondering what was going on. Then I see rtl_tcp sent about 80GB of network data. Looks like rtl_tcp is sending around 5MB/s of data through the network and rtlamr is receiving around 5MB/s of network data from rtl_tcp.</p><p>I'm assuming rtl_tcp using the TCP protocol and sending all the data through the network? But 5MB/s of data? 5MB/s is 40 Mbs. Wow!</p>
+<blockquote>
+''2017-06-26 at 10:57pm UTC, bemasher wrote:''
+<p>Each sample is two bytes (I and Q) and if you're running rtlamr at full bandwidth (72 samples per symbol and above comes out to ~2.36MS/s) that's at least 4.5MB/s. So it does move a lot of data. In most cases, if you're running rtl_tcp on the same system as rtlamr, you won't actually be transferring any of that over a physical network.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-05-24 at 12:16pm UTC, andrewwatkin wrote:''
+<p>Hi,</p><p>I'm trying to use rtlamr to read my itron AMI7 meter, although I have no way of knowing how to read the data. My meter does not show any type of (known to me) serial number to follow, as everything I discover in SCM doesn't match. I know the AMI7 isn't listed in the spreadsheet, but wondering how to properly config rtlamr to get this data. Thanks!</p>
+<blockquote>
+''2017-05-24 at 11:01pm UTC, bemasher wrote:''
+<p>From the FCC test report for the SK9AMI7, it does appear to support OOK @ 16384bps for 5.8ms per message, which would indicate an SCM message (12 bytes). Given the meter's label contains a hexadecimal digits for the meter id, you'll likely want to convert those to decimal before attempting to match messages to your meter. The meter's id may also have it's commodity type concatenated onto the ID in hex as well so be aware of that as well. If you'd be willing to send a photo of the face of your meter privately, I can help identify your meter's id.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-05-22 at 3:38pm UTC, Anonymous wrote:''
+<p>OK, I managed to get the readings and want to only ready on of the 90 and use the data in a nice chart like below, can some one point me in the right direction?</p><p>Thanks</p>
+
+</blockquote>
+
+<blockquote>
+''2017-05-17 at 11:38pm UTC, Anonymous wrote:''
+<p>HI<br>I must be missing something, i downloaded and installed the go program, they the binary (not sure where that goes) i have the github sync done what next?  Do you have a step by step for dummies? I can contact localhost and 127.0.0.1:6060  but all that does is bring me  to the go main page.</p><p>Any help would be greatly appreciated.</p>
+<blockquote>
+''2017-05-24 at 11:02pm UTC, bemasher wrote:''
+<p>You'll need to do a little more research on your own, if you can't follow the instructions at the beginning of the README on github, you'll probably not get much out of my help either.</p>
+
+</blockquote><blockquote>
+''2017-05-28 at 4:09am UTC, hyteckit wrote:''
+<p>I'm responding to you here instead.</p><p>1. Install influxdb - use to store your meter data<br>2. Install Grafana - use to display your meter data is pretty plots/graphs</p><p>Download bemasher go script:</p><p><a href="https://gist.github.com/bemasher/7af275c3d2fd3f02933e7990e8e27d41" rel="nofollow noopener" title="https://gist.github.com/bemasher/7af275c3d2fd3f02933e7990e8e27d41">https://gist.github.com/bem...</a></p><p>I only use rtlamrrd.go and rtlamr.env. The other 2 are service scripts, but I just run the commands manually. Nothing against the service scripts. It's running off my Mac temporary. I'll set up the service scripts once I moved everything to a raspberry pi or something.</p><p>1. modify rtlamrrd.go with your influxdb settings<br>2. modify rtlamr.env with your meter settings</p><p>Starting up all the scripts/apps/services</p><p>1. start up influxdb. create a database for your meter data. consult influxdb guide. <br>2. start up rtl_tcp. I just run '/usr/bin/rtl_tcp' or 'rtl_tcp' from the command line.<br>3. set up your environment variables from rtlamr.env. I run 'set -o allexport; source rtlamr.env; set +o allexport' from the command line. This will set your environment variables so it's available to the rtlamrrd.go script.<br>4. Run rtlamr and pipe it to the rtlamrrd.go script from command line. I run "/bin/sh -c '/Users/hyteckit/go/bin/rtlamr | go run /Users/hyteckit/Sites/SDR/RTLAMR/rtlamrkit.go'". Your path to rtlamr will be different of course. This is where it writes the meter data to the influxdb<br>5. start up grafana and set it up to read the data off of influxdb</p><p>See. Wasn't so hard. :-D</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-03-25 at 4:52pm UTC, Milesrh wrote:''
+<p>Thanks for this project!  I am trying to use your excellent rtlamrrd service and I am not able to get the json to parse properly.  There aren't any runtime errors but the line that logs the received message shows the following:</p><p>{EndPointType:0 EndPointID:0 Consumption:0 IntervalCount:0 Intervals:[]}</p><p>I added some debugging statements and the stdinBuf.Bytes() has value and adding stdinBuf.Text() shows the following:</p><p>{"Time":"2017-03-25T12:39:34.070885847-04:00","Offset":0,"Length":0,"Message":{"ID":61477235,"Type":4,"TamperPhy":2,"TamperEnc":0,"Consumption":3414,"ChecksumVal":46769}}</p><p>I've got Grafana all setup with my Influxdb datasource but I am just not able to get data written to it.  Any assistance you can offer would be greatly appreciated.</p>
+<blockquote>
+''2017-03-25 at 5:38pm UTC, Milesrh wrote:''
+<p>I see now that I misidentified the meter; the example I provided is from some other utility or someone else's house.  Is there a way to verify which meter(s) I am reading using the ID value sent in the SCM with the physical meter?</p>
+
+</blockquote><blockquote>
+''2017-03-25 at 7:54pm UTC, disqus_Y0blKolzj7 wrote:''
+<p>Look on the underside of your meter and on the ERT module itself there should be an Itron sticker with "05 XXXXXXXX"; the Xes are your ID#. I've only seen this module as a retrofit board on the GE I-70S meter, so if you've got a different model it might look a little different... but it'll be an 8-digit code with a barcode somewhere nearby.</p><p>Unfortunately, most (or all?) 41ER-1 modules work in "Wake-Up" mode, so odds are it won't broadcast any data until the utility company vehicle drives by on the meter reading date.</p>
+
+</blockquote><blockquote>
+''2017-03-26 at 1:28am UTC, Milesrh wrote:''
+<p>success!  my parse was failing because I am just starting with Go and since my message was SCM, my field names were different and were not being assigned when unmarshalling the rtlamr json.  Thanks again for this project!</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-03-22 at 4:37am UTC, lance_dyer wrote:''
+<p>I'm successfully receiving data from Itron 100W in SCM+ mode. Thanks for the great project!</p>
+<blockquote>
+''2017-03-22 at 5:44am UTC, bemasher wrote:''
+<p>Glad to hear it!</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-02-26 at 7:57pm UTC, lukeskaff wrote:''
+<p>I am very interested to see how others are parsing the data and what cloud data platforms or local software they are running to visualize it.  Anyone willing to chime and share were they are piping / pushing there output data to and what they are using for data graphing / visualization.</p>
+<blockquote>
+''2017-02-26 at 9:02pm UTC, disqus_Jf1mA8vqC0 wrote:''
+<p>i just save to flat files on a network share, all Linux stuff on Raspberry PI 3's.</p><p>I use command line tools (cat, sed, awk, tail) to pull the appropriate data into gnuplot and that makes my graphs.</p><p>A few other scripts write local web pages that Apache displays and reloads frequently<br>Pertinent line to get the data values:</p><p>cat /HD/rtlamr/rtlamr.log|grep ID:51417813|tail -1440|awk '{ print $8/100 }'</p><p>Gets the last 1440 lines of what my meter shows for KWH out. Likewise for other values</p><p>All local stuff. I don't use "the cloud" as I only need it local not from the rest of the world.</p><p>Nothing fancy but I am looking into using a Round Robin Database (rrdtool) next</p><p>Not much to it really.</p><p>Sorry, I don't have the M$ virus installed on any computers so all I can offer is Linux options.</p><p>Tom</p>
+
+</blockquote><blockquote>
+''2017-02-26 at 9:56pm UTC, bemasher wrote:''
+<p>I'm piping rtlamr output (json) directly to another program and storing the consumption values of my power meter in an influxdb database for consumption by grafana.</p><p>Code:<br><a href="https://gist.github.com/bemasher/7af275c3d2fd3f02933e7990e8e27d41" rel="nofollow noopener" title="https://gist.github.com/bemasher/7af275c3d2fd3f02933e7990e8e27d41">https://gist.github.com/bem...</a></p><p>Pretty Picture:<br><a href="https://uploads.disquscdn.com/images/5ae605a5069309f7a9ff74a6691b4d733c1b2c2e1be19efe39cee2d7a4be16e9.png" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/5ae605a5069309f7a9ff74a6691b4d733c1b2c2e1be19efe39cee2d7a4be16e9.png">https://uploads.disquscdn.c...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-02-22 at 10:50pm UTC, Anonymous wrote:''
+<p>This is awesome! Thanks for the work.</p><p>I'm struggling with the setup for some reason, I'm sure I'm overlooking something silly. After go get <a href="http://github.com/bemasher/rtlamr" rel="nofollow noopener" title="github.com/bemasher/rtlamr">github.com/bemasher/rtlamr</a> command, rtlamr -h displays the help menu as expected. I have $GOPATH\pkg\windows_amd64\<a href="http://github.com" rel="nofollow noopener" title="github.com">github.com</a>\bemasher which contains both rtlamr and rtltcp, but I can't seem to understand how to run rtl_tcp as there is no such executable, it doesn't seem to be a valid option when running rtlmar, and I'm just not sure what I'm missing!</p><p>Thanks for your help! I appreciate the opportunity to learn!</p>
+<blockquote>
+''2017-02-23 at 12:38am UTC, bemasher wrote:''
+<p>rtltcp (the golang package) wraps the protocol that rtl_sdr (the tool) uses to communicate. rtl_tcp is part of the set of tools provided for interacting rtlsdr compatible dongles. You need to install or build from source the tools here: <a href="http://sdr.osmocom.org/trac/wiki/rtl-sdr" rel="nofollow noopener" title="http://sdr.osmocom.org/trac/wiki/rtl-sdr">http://sdr.osmocom.org/trac...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-02-09 at 5:57pm UTC, disqus_YxabwaEcCi wrote:''
+<p>Will this work on a CN1S 30TA from Ltron? I cannot seem to determine if this meter is smart or not! Full Text "L200 120V 3W TYPE CN1S 30TA"</p><p>Amazing work though :) I can see other meters around me!</p>
+<blockquote>
+''2017-02-12 at 11:55pm UTC, bemasher wrote:''
+<p>If you can provide the FCC ID for your device I can do some more research.</p>
+
+</blockquote><blockquote>
+''2017-03-25 at 1:51pm UTC, mksmtr wrote:''
+<p>Sadly, I don't think the CN1S is equipped with a radio. I believe the 'R' in CN1SR designates a radio-equipped meter.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-02-02 at 4:08pm UTC, disqus_Jf1mA8vqC0 wrote:''
+<p><nowiki>[Comment Deleted]</nowiki></p>
+
+</blockquote>
+
+<blockquote>
+''2017-02-01 at 8:20pm UTC, perrykundert wrote:''
+<p>Thanks for such a great piece of software!</p><p>Would you know of a way to obtain any recordings of raw sample data containing ERT transmissions, for experimentation?</p>
+<blockquote>
+''2017-02-02 at 12:10am UTC, bemasher wrote:''
+<p>You will need access to your own ERT-compatible meter, an rtl-sdr dongle and computer to run rtlamr. rtlamr is capable of dumping IQ samples for successfully received messages.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-01-23 at 4:18am UTC, disqus_O5MagFXm3E wrote:''
+<p>Thanks for this great piece of software!! I am reading IDM messages transmitted by my Itron C1A-3. Quick question: what are the units for the TransmitTimeOffset? Attempting to write a backfill script (in python) similar to your GO implementation for when my little server goes offline.. :)</p>
+<blockquote>
+''2017-01-26 at 3:54am UTC, bemasher wrote:''
+<p>I believe TransmitTimeOffset is a random offset from the scheduled transmission time to avoid collisions with other nearby meters operating on the same hopping pattern. My guess would be that since it is a 16-bit integer (not sure about the signedness, probably unsigned), it is measured in milliseconds.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-01-23 at 2:53am UTC, WardLeB wrote:''
+<p>Hi bemasher,<br>I have been having a lot of fun with the project and really like Go.<br>I am trying to determine the hopping order of an Itron meter.  So far what I have done is modify your program to save the index into the raw data array of the start of each message.  I then run an FFT on the data and find the peak from which I should know the frequency relative to the dongle IF.  I add the delta between the center frequency and IF.  What I get seems reasonable but is off by 3.4-3.6 Mhz from a narrow band receiver I have.  I am not an RF guy so maybe I am all wet.</p><p>I also am not sure how this will work with an IF of 6 Mhz and a sample rate of 2.9 Mhz which would put it way below the nyquist frequency.  Any thoughts?<br>Thanks,<br>Ward</p>
+<blockquote>
+''2017-01-23 at 3:14am UTC, bemasher wrote:''
+<p>There are a couple of things that might be plaguing your setup. The first of which is that the tuner's AGC can be overly sensitive and pickup messages outside of the receivable bandwidth due to overloading and the like, you can avoid this by using the lowest gain available that still receives messages from your meter. The other issue is that because OOK is a form of amplitude modulation and is fairly spread out on the spectrum, you may receive messages from channels adjacent to your receivable bandwidth, you'll likely want to ignore messages received in the outermost channel frequencies of your current receivable bandwidth.</p><p>The FHSS branch on the github page is quite old but has all of the necessary logic (and DFT) to determine the hopping pattern of a particular meter if you're interested in looking at it. It uses a 12-point DFT to determine which channel each message was received on and will randomly hop to channels for time slots which messages have not yet been received on and attempt to receive messages on channels previously established.</p><p><a href="https://github.com/bemasher/rtlamr/tree/fhss" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/tree/fhss">https://github.com/bemasher...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-01-19 at 2:05am UTC, Anonymous wrote:''
+<p>I was running an older copy of rtpamr which had the option -logfile, but that does not seem to exist in the current version.  What alternative is there for  getting hte data into a file for further processing</p>
+<blockquote>
+''2017-01-19 at 2:15am UTC, johnloverso wrote:''
+<p>You can use file redirection -- see the comments in the commit: <a href="https://github.com/bemasher/rtlamr/commit/3fef2118f30633fede3f19c621e3f95c403736c7" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/commit/3fef2118f30633fede3f19c621e3f95c403736c7">https://github.com/bemasher...</a></p><p>Note that I run rtlamr under Windows, and I found that using redirection (when launched from a batch file) sometimes caused it to hang, a problem I didn't have when using the -logfile option. Thus, I still use an older version of rtlamr (that I built myself).</p>
+
+</blockquote><blockquote>
+''2017-01-19 at 8:15pm UTC, disqus_Jf1mA8vqC0 wrote:''
+<p>John;</p><p>In a terminal window..</p><p>I simply redirect to a file with Linux anyway. "rtlamr&gt;&gt;somefile.log"</p><p>That "&gt;&gt;" appends lines to the end of the file until the program exits.</p><p>If you want to watch the data in that file while it is running just use <br>tail -f somefile.log and it will print the lines to the screen as they get added to somefile.log.</p><p>Best of luck.</p><p>Tom</p>
+
+</blockquote><blockquote>
+''2017-01-19 at 10:50pm UTC, johnloverso wrote:''
+<p>Hmmm.  I replied to this yesterday, but my comment seems to no longer be here.</p><p>Update; now the comment appears below.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2017-01-14 at 4:41pm UTC, disqus_Jf1mA8vqC0 wrote:''
+<p>Big thanks for the Linux binary. It works pretty well on my bi-directional "Vision" meter. That meter shows as a type "8"  the reported numbers match my meter's display for delivered, received and net.  The ID on these is the same, except the last 2 digits, as expected.</p><p>However, I get another reading that is a type "5" that shows data that does not match any values on my meter. The ID is different from the others.</p><p>City meter reader is my neighbor in this tiny town with City own utilities and he says I have the only solar grid tie and first and only smart meter in town so I am curious what I may be seeing?</p><p>I can filter these from my logs easily but wanted to be sure the meter is not sending usefull data out with another type label and completely different ID values?  I include a snippet of these lines below:</p><p>{Time:2017-01-14T10:18:03.138 SCM:{ID:51330648 Type: 5 Tamper:{Phy:00 Enc:03} Consumption: 1833817 CRC:0x965E}}<br>{Time:2017-01-14T10:25:21.166 SCM:{ID:50914703 Type: 5 Tamper:{Phy:00 Enc:03} Consumption:  820189 CRC:0x515D}}<br>{Time:2017-01-14T10:25:35.561 SCM:{ID:50914703 Type: 5 Tamper:{Phy:00 Enc:03} Consumption:  820191 CRC:0xFBFA}}<br>{Time:2017-01-14T10:27:34.994 SCM:{ID:50914703 Type: 5 Tamper:{Phy:00 Enc:03} Consumption:  820204 CRC:0xE500}}<br>{Time:2017-01-14T10:29:29.275 SCM:{ID:51417814 Type: 8 Tamper:{Phy:01 Enc:03} Consumption:   68434 CRC:0x4777}}</p><p>No way this nearly new meter has processed  8,000+ KWH in either direction or combined.</p><p>Sure appreciate the utility and any info you can toss my way.</p><p>Thanks again!</p><p>TomW</p>
+<blockquote>
+''2017-01-26 at 4:04am UTC, bemasher wrote:''
+<p>Of all the documentation i've found that associates commodity types and their endpoint types states that 5 is indeed a power meter. It is possible that this belongs to a commercial power installation. See this list for more information: <a href="https://github.com/bemasher/rtlamr/blob/master/meters.csv" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/blob/master/meters.csv">https://github.com/bemasher...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-12-08 at 7:44pm UTC, disqus_BthmlNFzHU wrote:''
+<p>Hi!  Thanks for this project!   I have two questions.  I have 2 identical model electric meters on the side of my house.  They were there for upstairs / downstairs when my house was an apt.  I can pick up approx 25 meters on my street but I can only see 1 of the 2 above.  They are Schlumberger Centron FCC ID: F9CC1R-1.  The IDs start with type=04.  The 8 digits of the id are similar.  The weird thing is I can see a meter 1 digit off from the meter I can't see on my house?</p><p>I'm using a generic RTL2832U With antenna it came with (5-6")</p><p>I was also trying to see my Gas meter which is an Itron Model 40G with a type of 02.  I don't see any Type 02 show up in my readings.  I'm guessing this is a meter that requires a wake up signal?  If yes, if there anyway to wake it up once or twice a day :)</p><p>Thanks again for all your work!</p>
+<blockquote>
+''2016-12-11 at 11:38pm UTC, bemasher wrote:''
+<p>Bad news on the 40G, I've got one as well. In fact it was the reason I started this project in the first place. Unfortunately, the 40G's appear to be primarily configured in wake-up mode. Waking up your meter more often than the utility has planned for will kill the battery prematurely, and transmitting in a licensed band (the wake-up signal is meant to be transmitted above the 915MHz ISM band) without permission is illegal. Long story short: don't.</p><p>As for the two meters on your house, one may no longer be in use but you can specify that both should be listened for using -filterid=00000001,00000002 style syntax where the two values are the ID's of the meters on your house.</p>
+
+</blockquote><blockquote>
+''2017-03-25 at 1:58pm UTC, mksmtr wrote:''
+<p>Anthony, I think that the meter you're seeing that is one digit off from the meter on your house is possibly a second register, or message, from the same meter. Itron meters are equipped to send out a couple of messages. And I think the identifier is the FCC# bumped up by a digit for the subsequent messages. For instance, a meter may send out a SCM and an IDM. And also trailing month data consumption info....and more</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-11-24 at 8:23pm UTC, SomeoneInArizona wrote:''
+<p>Based on what I'm reading, this is likely just noise that happened to be read as data... unless I'm misunderstanding the earlier response that the SCM+ protocol ID ought to show as 0x1E.</p><p>Turns out while others on our system (that merged companies) have Itron, we have an Aclara Star for our water (my targeted read) that, on closer inspection of our actual unit lists a 460 MHz frequency. as you can see, I was scanning 1.4 GHz assuming they were using Itron here, as well. (Sorry.)</p><p>C:\RTLAMR&gt;rtlamr -freqcorrection=47 -centerfreq=1429500000 -msgtype=scm+<br>10:28:42.844762 decode.go:82: CenterFreq: 1429500000<br>10:28:42.847262 decode.go:83: SampleRate: 2359296<br>10:28:42.849260 decode.go:84: DataRate: 32768<br>10:28:42.851260 decode.go:85: SymbolLength: 72<br>10:28:42.852761 decode.go:86: PreambleSymbols: 16<br>10:28:42.852761 decode.go:87: PreambleLength: 2304<br>10:28:42.856262 decode.go:88: PacketSymbols: 128<br>10:28:42.865761 decode.go:89: PacketLength: 18432<br>10:28:42.867268 decode.go:90: Preamble: 0001011010100011<br>10:28:42.869262 main.go:96: GainCount: 29<br>{Time:2016-11-24T11:24:47.491 SCM+:{ProtocolID:0x8D EndpointType:0x86 EndpointID:1540025411 Consumption: 488604965 Tamper:0xF9EB PacketCRC:0x16D8}}<br>{Time:2016-11-24T12:12:01.713 SCM+:{ProtocolID:0xF5 EndpointType:0xE9 EndpointID:1750219280 Consumption:1382300188 Tamper:0xEE5E PacketCRC:0xFC7B}}<br>{Time:2016-11-24T12:59:53.469 SCM+:{ProtocolID:0x03 EndpointType:0x10 EndpointID: 484553060 Consumption:1283533902 Tamper:0xE599 PacketCRC:0x10DF}}</p>
+<blockquote>
+''2016-11-25 at 1:18am UTC, bemasher wrote:''
+<p>I believe both Itron 100W and 200W use Network Interval Messages (NIM), which are frequency modulated but have the same basic structure as the rest of the ERT protocol and read similarly to IDM's but have a few water specific fields. I have a prototype decoder but I've never been able to test it on data from the wild. I've never seen anything from Aclara before.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-11-24 at 11:41am UTC, SomeoneInArizona wrote:''
+<p>Looks like we might have a Itron 200W setup - any word on those? Looks to be 1.4 GHz by all their docs but no transmission type specified other than FM that I could easily find. Their docs claim it doesn't use SCM or SCM+, but other PowerPoint decks their people left around the web while doing show-and-tells seems to suggest otherwise.</p>
+
+</blockquote>
+
+<blockquote>
+''2016-11-12 at 5:02pm UTC, scottnordquist wrote:''
+<p>Hi. I'm new to SDR and was intrigued by your meter reading application. I purchased a NooElec Nano2+ to enable me to read my power meter. To that end, I have tried to make the rtlamr code work on my windows machine but have not had any success. The meter I am trying to read is an Itron C2SOD. Below are the steps I have taken to sort out the issue I am having.<br>1. run rtlamr_windows_386/rtlamr.exe and rtl_srd_release/x32/rtl_tcp<br>        - in the rtlamr.exe window the output is<br>08:12:35.610702 decode.go:82: CenterFreq: 912600155<br>08:12:35.610702 decode.go:83: SampleRate: 2359296<br>08:12:35.610702 decode.go:84: DataRate: 32768<br>08:12:35.610702 decode.go:85: SymbolLength: 72<br>08:12:35.610702 decode.go:86: PreambleSymbols: 21<br>08:12:35.610702 decode.go:87: PreambleLength: 3024<br>08:12:35.610702 decode.go:88: PacketSymbols: 96<br>08:12:35.610702 decode.go:89: PacketLength: 13824<br>08:12:35.610702 decode.go:90: Preamble: 111110010101001100000<br>08:12:35.610702 main.go:96: GainCount: 29<br>      - in the rtl_tcp window the output is<br>client accepted!<br>set freq 912600155<br>set sample rate 2359296<br>set gain mode 0</p><p>Problem: There is no further output in the rtlamr window although the communication between rtlamr and rtl_tcp seemingly is functional</p><p>2. I attempted to gather raw signal samples using rtlamr_windows_386/rtlamr.exe -samplefile=rawsignal</p><p>Problem: The file rawsignal has zero length which I assume is the reason nothing is being decoded in step 1. above.</p><p>3. Using SDRSharp.exe configured to RTL-SDR (TCP) source mode I can see signals in the 902-927 MHz range which is at odds with the result in step 2.</p><p>4. To do a simple test of the Nano2+ I used the setup in step 3 and tuned to a local FM station which I can decode and hear so it seems like the Nano2+ is functioning at least in some way.</p><p>Is there something fundamental I am missing with steps 1 and 2? Are there any suggestions as to what I am doing wrong and how to debug the situation? I'd appreciate any help to resolve this.</p><p>Thanks,</p><p>Scott</p>
+<blockquote>
+''2016-11-13 at 1:55am UTC, bemasher wrote:''
+<p>You may want to see if your meter is using one of the other 2x message types:</p><p>rtlamr -msgtype=idm</p><p>and</p><p>rtlamr -msgtype=scm+</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-11-09 at 6:45pm UTC, sigmapic wrote:''
+<p>I'm interested in reading my water meter index.<br>I have an Itron EverBlu Cyble RF module:<br><a href="https://www.itron.com/fr/-/media/itron/integration/brochure/moduleeverbluenhancedpbfr0312.pdf" rel="nofollow noopener" title="https://www.itron.com/fr/-/media/itron/integration/brochure/moduleeverbluenhancedpbfr0312.pdf">https://www.itron.com/fr/-/...</a></p><p>These modules uses the RADIAN protocol.<br>Modulation is FSK.<br>Frequency is 433.82 MHz.</p><p>So, it's different from ERT protocol.</p><p>Some researchs have already been started:<br><a href="http://www.lamaisonsimon.fr/wiki/doku.php?id=maison2:compteur_d_eau:compteur_d_eau" rel="nofollow noopener" title="http://www.lamaisonsimon.fr/wiki/doku.php?id=maison2:compteur_d_eau:compteur_d_eau">http://www.lamaisonsimon.fr...</a></p><p>Your experience may be interesting to understand the RADIAN protocol.</p><p>Some guys have already sniffed communications between meter and hand recorder.</p><p>It seems that bytes sent by the hand recorder are spaced by 0111 bits and  bytes sent by the meter are spaced by 011 bits (most of the time).</p><p>I analysed data posted on the net but I don't have enough information to progress (Refer to attached picture)<br><a href="https://uploads.disquscdn.com/images/075ec16f4d2b9953f07340609bf53364ddddf6a416ccbd2457f975d421a1e4f7.jpg" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/075ec16f4d2b9953f07340609bf53364ddddf6a416ccbd2457f975d421a1e4f7.jpg">https://uploads.disquscdn.c...</a></p><p>I have several open points:<br>- why they introduced some "spacer bits"<br>- how is encoded the serial number of the meter (present on the meter)<br>- what CRC algorithm is used and what data are checked<br>- I didn't find the size of the frame in the frame</p><p>If someone can help me....</p><p>Thanks</p>
+
+</blockquote>
+
+<blockquote>
+''2016-10-30 at 7:43pm UTC, disqus_RfEJb6IqPF wrote:''
+<p>First, awesome job on this software!  I just purchased a NooElec Mini 2+ and it is working great.  I have an Itron 52ESS electric meter and receive SCM messages for my meter and a few others - I live out in the country so not a lot of folks around.</p><p>I was able to hook into a new gas main running down the main road feeding a new plat about .5 miles away - I believe I am the only one around who has been connected so far.  I have a Itron 100G DLS and am very please to be receiving SCM+ messages; further confirms I am the only one around as my meter is the only data received for gas.  I just filled out the meter form so this can be added as a valid meter.</p><p>Further I see where you have a FSK branch and a NIM type - I have compiled and ran and it seems to be working.  Over the course of about an hour I will see 3-4 messages appear; however, they appear to be hex (or something - I'm in IT but more networking as opposed to programming although I have some rudimentary coding knowledge).  Wondering if (and how) I can decode the data that is printed?</p><p>Here is an example of a 30 minute capture:<br>rtlamr -msgtype=nim -centerfreq=912000000<br>14:30:53.085420 decode.go:82: CenterFreq: 912000000<br>14:30:53.087925 decode.go:83: SampleRate: 2549592<br>14:30:53.094429 decode.go:84: DataRate: 35411<br>14:30:53.097431 decode.go:85: ChipLength: 72<br>14:30:53.102434 decode.go:86: PreambleSymbols: 24<br>14:30:53.103435 decode.go:87: PreambleLength: 3456<br>14:30:53.112441 decode.go:88: PacketSymbols: 736<br>14:30:53.118946 decode.go:89: PacketLength: 105984<br>14:30:53.119446 decode.go:90: Preamble: 010101010001011010100011<br>14:30:53.120447 main.go:97: GainCount: 29<br>1FB10BC39A545FABCD1F093C889B68DD1FFD2755D36B13BD9262D2EE67160A9170E6D5EF4D1CB5E64E09CCE675A6068AD095D77C2F5E75B61E4633B7347D999BF1489A5CC4A237DE1F8FB4CAD3CDD4A30DA5021A64597AFF<br>1FB10B439864DFAB6D1F2D3C989B78DD1DFD3755D36B12319263D0AE61160A9130E6D4BF4D1DB5E66E09CCE635E6068AD095D77C215E35F61E173337307D9993F34CB35CE0A337CE0F8FB48AD3CD9CB70DA503CE64D97AFF<br>1F077911C843332F0FCDE50F4D7EB095A856D5EA376253D49EDE6B4A9D8AACFA3A68A10A3B3FFC117169063CEB574D926E6A1BDEB44B1D60333830B3E2A51A74C947C4EBCE6C4F54B66A4812CB858968E892B19ED85BCEE3<br>1F5C642EFF86EDBC2FA7CBABFFE16002017F8C26469C969D0F2DD7BB1706E2779F4DC52ACFDE82A007945B3B7B8F648CCB9197793F1C714A3B63C13FDB9F5DDC143E3BF68004A05A844E07D850F17423F6B15A3336F28B2C</p><p>Also would like to offer my assistance if I can provided any meter data as you work on this; would be very happy to help.</p><p>Thanks,<br>Dave</p>
+<blockquote>
+''2016-10-30 at 8:28pm UTC, bemasher wrote:''
+<p>I believe the nim decoder in the fsk branch isn't currently configured for actual nim messages. That was a testing decoder I had re-purposed for messages from Elster meters. There are currently no CRC checks done on those messages, so 3-4 an hour tells me it's hearing noise that has 0x1F in the first byte of the message and that those aren't actually messages.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-10-11 at 11:59pm UTC, disqus_YCKFxToc0x wrote:''
+<p>Any updates for the Flex 530X hydro meter or am I out of luck?</p>
+
+</blockquote>
+
+<blockquote>
+''2016-10-04 at 1:27pm UTC, disqus_3BJDI4uERi wrote:''
+<p>can anyone offer support to get this running and making txt and csv files?</p>
+<blockquote>
+''2016-10-04 at 10:57pm UTC, bemasher wrote:''
+<p>Start with telling us what you've tried.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-08-15 at 5:58pm UTC, ocnek1 wrote:''
+<p>Hello,</p><p>I have a Elster R2S (4557A-RX2EA4).  Do you know if this meter is compatible with RTLAMR?</p><p>Thanks.</p>
+<blockquote>
+''2016-08-17 at 1:42am UTC, bemasher wrote:''
+<p>It isn't currently supported, however I am working on a branch that will have support for Elster's AMR protocol and needs testing.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-07-27 at 2:15pm UTC, amirtadayon wrote:''
+<p>Do R900-based meters use an OOK modulation scheme? If not, what modulation do they use to transmit the meter reading?<br>Thanks</p>
+<blockquote>
+''2016-07-27 at 6:15pm UTC, amirtadayon wrote:''
+<p>Are there any CRC bits in R900 packets?</p>
+
+</blockquote><blockquote>
+''2016-07-27 at 10:52pm UTC, bemasher wrote:''
+<p>Yes, however, the preamble is manchester coded while the remainder of the message is encoded using a unique set of 3-chip symbols, see the source code for details.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-07-08 at 2:05pm UTC, amirtadayon wrote:''
+<p>Hi,<br>1. Could you please point me to a document explaining different fields in SCM+ message? <br>2. Do you know about the frequency hopping pattern? How can i find out the pattern o frequency hopping? How often does a meter hop its frequency on which it sends its messages?</p>
+<blockquote>
+''2016-07-10 at 11:05pm UTC, bemasher wrote:''
+<p>If you can get a copy of this patent, it describes the format of the SCM+ message in detail.<br><a href="https://www.google.com/patents/WO2013019595A3" rel="nofollow noopener" title="https://www.google.com/patents/WO2013019595A3">https://www.google.com/pate...</a></p><p>FrameSync: preamble.<br>ProtocolID: the message type, in this case 0x1E represents SCM+<br>EndpointType: the commodity type of the meter, the least significant nibble of this value should coincide with values received via SCM or IDM messages.<br>EndpointID: uniquely identifies a meter.<br>Consumption: total amount of a commodity consumed up to the time the message was transmitted.<br>Tamper: a series of flags which indicate things like backflow and leaks for water and gas meters, power outages for power meters.<br>PacketCRC: used to determine packet validity.</p><p>Frequency hopping patterns are meter specific. My experience is that at least some of Itron's power meters use fixed hopping patterns that simply repeat. Most commonly meters transmit one message per protocol per channel every 30 seconds and use 50 channels.</p><p>To determine a meter's frequency hopping pattern you either need to be able to receive the entire spectrum on which a meter will transmit with a single receiver, or be able to hop to new channels between messages and know on which channel and at what time a meter transmitted in relation to it's previous messages. There is an old branch of rtlamr which handles this for Itron's SK9C1A-3 equipped meters. If you want to adapt this for use with your own meter, you will need to know channel frequencies for your particular meter.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-28 at 6:28pm UTC, amirtadayon wrote:''
+<p>Hi<br>I have an Elster A3RAL meter equipped with Itron module A3 3G. Do you know if the meter sends any AMR messages (either SCm or IDM). Do you know about the format of the data packet it sends? Modulation? ...</p>
+<blockquote>
+''2016-06-29 at 12:34am UTC, bemasher wrote:''
+<p>It uses HSDPA and does not support the ERT protocol.</p><p><a href="https://en.wikipedia.org/wiki/High_Speed_Packet_Access#High_Speed_Uplink_Packet_Access_.28HSUPA.29" rel="nofollow noopener" title="https://en.wikipedia.org/wiki/High_Speed_Packet_Access#High_Speed_Uplink_Packet_Access_.28HSUPA.29">https://en.wikipedia.org/wi...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-27 at 2:45pm UTC, disqus_YijAAlaMRm wrote:''
+<p>Hello,<br>Trying this for the first time today and I'm having newbie issues. I'd like to read data from my Itron C2S0D (electric utility smart meter).</p><p>Here's a  picture of what's happening:<br><a href="https://uploads.disquscdn.com/images/a112202ac20a1ea34bf4e2104deeb147bb87404f8505634b8a80575dcb6e22ec.png" rel="nofollow noopener" title="https://uploads.disquscdn.com/images/a112202ac20a1ea34bf4e2104deeb147bb87404f8505634b8a80575dcb6e22ec.png">https://uploads.disquscdn.c...</a></p><p>Any ideas of what I'm doing wrong?</p><p>Thanks, Greg</p>
+<blockquote>
+''2016-06-29 at 12:35am UTC, bemasher wrote:''
+<p>Your meter should support the ERT protocol but may have it's radio disabled depending on how your utility reads the meters it manages.</p>
+
+</blockquote><blockquote>
+''2016-07-02 at 10:56pm UTC, disqus_Y0blKolzj7 wrote:''
+<p>Hey Greg, try using "rtlamr -msgtype=scm+" most C2SOD meters I've seen broadcast 10-digit SCM+ messages.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-16 at 2:09pm UTC, amirtadayon wrote:''
+<p>Hi, <br>Do you know what unit the meters use to show consumption for electric, gas and water? After parsing the consumption field, shall i scale it to match the number written on the bill.</p>
+<blockquote>
+''2016-06-20 at 4:44am UTC, bemasher wrote:''
+<p>Generally ERT power meters transmit hundredths of a kWh. I'm not sure about gas or water meters.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-14 at 3:05pm UTC, amirtadayon wrote:''
+<p>Hi,<br>What's the algorithm you use for decoding the received signal? How is the Manchester decoder implemented?</p>
+<blockquote>
+''2016-06-15 at 12:30am UTC, bemasher wrote:''
+<p>After determining the amplitude of the signal, a step function the length of a symbol is used as a matched filter, applied using convolution to detect transitions in the signal, each peak or trough represents a 1 or a 0. The sign bit of each sample after filtering represents it's bit value.</p><p>See <a href="http://bemasher.github.io/rtlamr/signal.html" rel="nofollow noopener" title="http://bemasher.github.io/rtlamr/signal.html">http://bemasher.github.io/r...</a> for plots and details.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-14 at 6:40am UTC, bear_the_dog wrote:''
+<p>I have just started playing with this and find some interesting things. I'm not sure what to make of all of it yet, but I'm still pretty new at this. I have been able to identify my electrical meter out of the many I'm picking up. I was able to figure it out based on a number on my meter itself lined up with an ID in the log. In the CSV output, the first column is a time stamp. Then there are several columns that I don't know what to make of... I have to columns of numbers that are only zeros. Then I have an ID column, followed by a TYPE column followed by two columns I can't figure out what they mean, followed by usage followed by a CRC number that seems also gibberish. So only the Timestamp, ID, Type and Usage seem to have any barring to me. Under "Usage", I find that the number on my meter needs to be divided by 100 to give me units in KWH. I guess one could say that my values are in decawatts, which is rather strange unit of measurement. I have yet to figure out my water meter. There are several water meters being picked up and I'm assuming one of them is mine but I'm not having any luck... it doesn't have any numbers on the outside giving me a clue like the power meter. Also, if it matters to anyone, my meter is a "Net Meter", as I have solar now and it runs "backwards" at times.</p>
+
+</blockquote>
+
+<blockquote>
+''2016-06-12 at 11:16pm UTC, danorum wrote:''
+<p>Do you know if this will work with any of the GE smart meters? The FCC ID on my meter is OWS-NIC514</p>
+<blockquote>
+''2016-06-13 at 1:29am UTC, bemasher wrote:''
+<p>It won't, your meter uses a Silver Spring Networks radio module that incorporates both a 2.4 GHz ZigBee radio and a 900 MHz mesh radio, they don't use the ERT protocol.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-05 at 4:55pm UTC, amirtadayon wrote:''
+<p>Hi,<br>I have a question regarding IDM. <br>Do you know how i can interpret the data in the Differential Consumption Interval, Tamper Counts, Power Outage. I would appreciate your descriptive and comprehensive response. <br>I'd like to plot the data in the Differential Consumption Intervals.<br>Thanks</p>
+<blockquote>
+''2016-06-05 at 10:47pm UTC, bemasher wrote:''
+<p>The differential consumption interval is a series of values representing the difference in consumption at 5 minute intervals, every 5 minutes a new value is shifted into the list and and old one is removed, you could plot the values as is to get power usage over time in 5 minute intervals. Tamper Counts and Power Outage flags are both meter specific and I haven't done any real research into them.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-06-02 at 2:51pm UTC, amirtadayon wrote:''
+<p>I've been trying to do crc detection on the IDM packet. Does any one know what is the polynomial, initial condition?<br>Could you please explain what type of hamming code is use to encode the packet length in an IDM packet?<br>Thanks</p>
+<blockquote>
+''2016-06-02 at 11:37pm UTC, bemasher wrote:''
+<p>For details on parameters of the CRC-16-CCITT used:<br><a href="https://github.com/bemasher/rtlamr/blob/2b386b09782ecc66ed67bd9633c08df09c0c199d/crc/crc.go#L14" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/blob/2b386b09782ecc66ed67bd9633c08df09c0c199d/crc/crc.go#L14">https://github.com/bemasher...</a><br><a href="https://github.com/bemasher/rtlamr/blob/2b386b09782ecc66ed67bd9633c08df09c0c199d/idm/idm.go#L61" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/blob/2b386b09782ecc66ed67bd9633c08df09c0c199d/idm/idm.go#L61">https://github.com/bemasher...</a><br><a href="https://github.com/bemasher/rtlamr/blob/2b386b09782ecc66ed67bd9633c08df09c0c199d/idm/idm.go#L83" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/blob/2b386b09782ecc66ed67bd9633c08df09c0c199d/idm/idm.go#L83">https://github.com/bemasher...</a></p><p>Packet length is stored as a uint8 in rtlamr, it is the most significant byte of the Packet Length field, I'm not sure about the particulars of calculating the Hamming Code of that value.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-02-27 at 5:23am UTC, disqus_8Z7kvn497s wrote:''
+<p>I've tried this out, and it seems like only R900 produces any results. The other types net no results after letting them run for 5 minutes. I'm not sure how to tell which meter is mine. The IDs I see don't seem to match up to any of the numbers on my meter, of which there are many :-)</p><p>My electric meter is a Landi+Gyr FOCUS AXR-SD. I see an FCC ID at the top, it is on a sticker that says "Silver Spring Networks". It is OWS-NIC514. Not sure if that is the FCC ID of the meter or something else.</p><p>I'm hoping my meter is compatible, but not sure how exactly to find my ID.</p>
+<blockquote>
+''2016-02-27 at 2:44pm UTC, disqus_8Z7kvn497s wrote:''
+<p>Looks like, based on some other comments the FOCUS AXR isn't compatible. However, @bemasher:disqus  at one point you mentioned you were interested in getting some data on the AMI mesh network packets.</p><p>I found the following:</p><p><a href="https://www.youtube.com/watch?v=yy6C6-xn5vs" rel="nofollow noopener" title="https://www.youtube.com/watch?v=yy6C6-xn5vs">https://www.youtube.com/wat...</a> (this is actually about my utility SMUD)<br><a href="https://www.bidon.ca/en/node/640" rel="nofollow noopener" title="https://www.bidon.ca/en/node/640">https://www.bidon.ca/en/nod...</a></p><p>Not sure if either of those provide some helpful info (I am very new to this SDR stuff). If there is anything I can run via rdl_tcp to open a port for you to hit and test with, or grab a log from rdl_sdr, please let me know.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-02-25 at 10:36am UTC, gekko150 wrote:''
+<p>I'm a bit late to the party and was wondering if anybody could post some sample outputs? I think everything is working but I'm not sure what should happen after these lines: <br>21:04:20.646868 decode.go:82: CenterFreq: 912600155<br>21:04:20.647512 decode.go:83: SampleRate: 2359296<br>21:04:20.647698 decode.go:84: DataRate: 32768<br>21:04:20.647850 decode.go:85: SymbolLength: 72<br>21:04:20.647997 decode.go:86: PreambleSymbols: 21<br>21:04:20.648134 decode.go:87: PreambleLength: 3024<br>21:04:20.648269 decode.go:88: PacketSymbols: 96<br>21:04:20.648412 decode.go:89: PacketLength: 13824<br>21:04:20.648547 decode.go:90: Preamble: 111110010101001100000<br>21:04:20.648693 recv.go:93: GainCount: 29</p><p>I don't get anything more after the last line.</p><p>Any help will be greatly appreciated.</p>
+<blockquote>
+''2016-02-26 at 12:06am UTC, bemasher wrote:''
+<p>You should series of messages with various fields surrounded by curly brackets. Have you identified your meter(s) on the compatible meter list?</p><p><a href="https://github.com/bemasher/rtlamr/blob/master/meters.csv" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/blob/master/meters.csv">https://github.com/bemasher...</a></p><p>You may also need to use one of the other supported message types using the -msgtype flag: scm, scm+, idm or r900</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-02-17 at 2:47pm UTC, disqus_dNUtpIAmun wrote:''
+<p>I got rtl_tcp working and rtlamr will connect to it but this is all it gives me. What am I doing wrong? I<br> found the FCC ID and model for my hydro meter though.</p>
+<blockquote>
+''2016-02-17 at 2:48pm UTC, disqus_dNUtpIAmun wrote:''
+<p>Here is the picture.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-02-17 at 2:46pm UTC, disqus_dNUtpIAmun wrote:''
+<p><nowiki>[Comment Deleted]</nowiki></p>
+
+</blockquote>
+
+<blockquote>
+''2016-01-27 at 4:53pm UTC, KanyonKris wrote:''
+<p>What is the process for upgrading to a new version? I ran:</p><p>go get <a href="http://github.com/bemasher/rtlamr" rel="nofollow noopener" title="github.com/bemasher/rtlamr">github.com/bemasher/rtlamr</a></p><p>but the rtlamr file was not updated (timestamp didn't change).</p><p>I looked at the other command line options for go, but seems like "get" should do the job. Ended up deleting everything in my go work directory and doing another get like above and that worked, but seems ugly. I'm guessing there's a better way.</p><p>BTW, when I installed rtlamr with the "go get" method and ran "rtlamr -version" all of the fields are undefined. I'm guessing the pre-built versions show version info. Would be nice if the "go get" built versions showed version info.</p>
+<blockquote>
+''2016-01-27 at 5:27pm UTC, bemasher wrote:''
+<p>go get -u <a href="http://github.com/rtlamr" rel="nofollow noopener" title="github.com/rtlamr">github.com/rtlamr</a> should issue a git pull and build the latest version of the code. See the issue you've submitted for more info on the version flag. I'll have more details on it soon. </p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-01-26 at 7:18am UTC, KanyonKris wrote:''
+<p>Just curious if anyone else is seeing duplicates. I'm monitoring my Iltron electric meter and at times I get 2, 3 and sometimes 4 transmissions with identical consumption.</p><p>Abort, I just saw the "-unique" command-line flag added to the latest version. So I guess this is common. Thanks for adding this option; it will save me some coding. BTW, the command line flags listed here on the wiki needs to be updated as the "-unique" flag is not shown.</p><p>I'll post this anyway in case other users wonder about duplicates.</p>
+<blockquote>
+''2016-01-26 at 8:37pm UTC, bill_wetzel wrote:''
+<p>Yes, I see many, many duplicates. The Itron is broadcasting the reading every 15 sec, 30 sec, or 60 sec, as determined by a setting established by the gas company. It is not broadcasting only on changes or on a trigger sent by a reading instrument. It has to broadcast frequently so that at least one transmission will be seen by a truck driving by. My software on the RPi receives all messages from my meter but sends a message to my server only when the reading changes.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-01-19 at 2:58pm UTC, bill_wetzel wrote:''
+<p>Doug,</p><p>First, let me thank you for a fantastic tool. I have been using it since last September for monitoring my gas meter (an Itron 100G DLT sending SCM messages in bubble-up mode) on a Raspberry Pi B+. While using 100% of the processor it runs fine for months at a time feeding readings to a python program which, in turn, sends changes in the reading to a web server for storage and display. An image of the resulting graph is below.</p><p>On two occasions, including once just two days ago, either rtl_tcp or rtlamr or both, terminate silently, that is, without any message that is visible to the program reading the output of rtlamr. A day or two may pass before I check the graphs, notice the missing data, and restart rtl_tcp and rtlamr. While the total gas consumption data is not lost the details during the outage is. Because it can take months to occur it is essentially impossible to repeat and diagnose. I could probably work around the problem by restarting rtl_tcp/rtlamr with a once a day cron job or even after every reading but that is untidy for a problem so infrequent.</p><p>Do you have any insights as to why rtl_tcp or rtlamr would fail? Have you ever seen it happen? I see no evidence of memory leaks after weeks of operation. I have substantial logging on the program reading from rtlamr but no indication of a failure though it is certainly possible that I'm missing a failure of the read. I don't have the version numbers of rtl_tcp or rtlamr but I built the packages in late September 2015 and probably downloaded the source a month or so earlier.</p><p>In the event that you are interested, here is a link to my weather site. The information on gas-consumption and links to the graphs are near the bottom of the page.</p><p><a href="http://www.wrwetzel.com/Weather/index.shtml" rel="nofollow noopener" title="http://www.wrwetzel.com/Weather/index.shtml">http://www.wrwetzel.com/Wea...</a></p><p>Thanks,<br>Bill</p>
+<blockquote>
+''2016-01-19 at 9:28pm UTC, bemasher wrote:''
+<p>I've started some work on an RPi optimized branch of the software that will remove the rtl_tcp dependency and control the dongle directly using the librtlsdr library. I suspect that must of the instability has to do with libusb issues on RPi Linux distributions.</p>
+
+</blockquote><blockquote>
+''2016-02-02 at 9:09pm UTC, equaleffrontery wrote:''
+<p>Bill,</p><p>I've been running RTLAMR for short periods on RPi as well. I haven't run into your issue yet, but good to know.</p><p>Noob question:</p><p>I'm using Python on a Windows machine and I'm trying to create a logger similar to what you've done. However, I'm having issues reading the data into my Python program.</p><p>I first tried to have Python call rtl_tcp and then rtlamr using "<a href="http://subprocess.call" rel="nofollow noopener" title="subprocess.call">subprocess.call</a>". But the applications open, run one iteration, and immediately close. Kinda like what happens when you double-click on "rtlamr" in Windows instead of running it from command line.</p><p>Then I tried using " &gt;filename.csv" to send the data to a text file, and then I used Python to check for the last value in the text file at regular intervals. Problem is, as soon as python opens the text file with "r" flag, Windows won't allow rtlamr to put any more data into the text file. Apparently I can't write from one application and read using another application in Windows.</p><p>Any help appreciated.</p><p>Tim</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-01-18 at 9:23pm UTC, disqus_hMsdrbJPdt wrote:''
+<p>Excellent tool, thanks a lot. I am posting just for others who might have the same problems I encountered trying to read Ottawa (Canada) Water Meters. The newest models are SCM+ and will require to download the source code and compile it yourself and not use the pre-compiled executables mentioned in earlier posts. Those do not work with SCM+ (Correct me if am wrong). Command line I am using to read meter is just rtlamr -msgtype=scm+</p>
+<blockquote>
+''2016-01-18 at 11:56pm UTC, bemasher wrote:''
+<p>That is correct. I'll be making a new binary release soon which will include all of those changes.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2016-01-11 at 5:19am UTC, Anonymous wrote:''
+<p>Many thanks for this most excellent tool - saved me from drilling a few holes in my house to run a sensor to my meter.  And from dubiously weatherproofing said holes.  I had no problems picking up my electrical meter (an Iltron 45ES-1 transmitter [FCCID:EO945ES-1] that seems loudest at 915MHz), but I can't find my gas meter (an Iltron 40GB transmitter, [no FCCID, but Canadian IC# 864D-101732A]).  The manual for the 40GB [ <a href="http://www.raleighes.info/Support/Opt-Out_files/40GB%20Gas%20Module%20Installation%20Guide%20Direct%20Mount_PUB-0025-100%20E.pdf" rel="nofollow noopener" title="http://www.raleighes.info/Support/Opt-Out_files/40GB%20Gas%20Module%20Installation%20Guide%20Direct%20Mount_PUB-0025-100%20E.pdf">http://www.raleighes.info/S...</a> ] says it's SCM, which is nice.  If anyone has insight on either of following two questions it would be greatly appreciated.</p><p>1: I've swept -centerfreq from 900-990MHz in 2MHz steps. Only really found anything between 910-920MHz.  Is there another range or step size I should be poking around in?</p><p>2: Are all gas meters type 12?  I can't find a breakdown of SCM types.  I can pick up a few 12's around 910MHz, but I hear over ten times more type 5's.</p><p>I haven't figured out if my utility (National Grid in Massachusetts) set their gas meters to wake-up or bubble-up, but at least their electrical meter is on bubble-up.  Again, thanks for the useful tool!</p>
+<blockquote>
+''2016-01-11 at 6:08am UTC, bemasher wrote:''
+<p>Your meter will have a sticker on it with ## ########## as the format, the 2-digit group is the Endpoint Type of your meter, the 10-digit group is the ID. The label should tell you what to be looking for in rtlamr and you can set the -filtertype and -filterid flags accordingly.</p><p>My experience is that gas meters are battery-operated and use wake-up mode, so you should only hear them when they are queried by the utility (once a month probably).</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-12-29 at 2:06am UTC, Anonymous wrote:''
+<p>I feel really dumb, but I've been looking at this for like an hour and I still can't figure out what's going on.</p><p>If I use the msgtype=scm, I get very infrequent messages and they seem to be of type 12 (gas). Possibly all from one ID, although they are so infrequent I haven't confirmed that.</p><p>If I use msgtype = idm, I get lots of messages but despite what the protocol page says there's no type field so I can't tell what it is. Maybe all electric? In any case, there's no consumption unless "LastConsumptionCount" is it and I don't see an ID that I could filter on anyway.</p><p>For msgtype = scm+, I see no type but I'm for sure getting multiple<br>meters. No way to link changing consumptions though since I don't see<br>an ID.</p><p>For msgtype = r900, I see ID and many different consumptions. No type, so maybe they are all electric?</p><p>In all cases, I haven't seen my kWh value go by. I have an Itron electric meter installed in the last couple of years. Is there any way to know what ID or msg type I should be looking for so I can narrow it down a little?</p>
+<blockquote>
+''2015-12-29 at 2:21am UTC, Anonymous wrote:''
+<p>Oh also, I don't understand the -centerfreq option. I see more traffic around 920M, so I used that option. rtlamr then reports a center of 912.something. rtl_tcp spits out that it got asked for 920M.</p><p>I assume this is just an incorrect or misleading message from rtlamr. In any case, it's another variable to worry about when I don't see my own meter showing up. Is there a way to know what frequency to look on other than trying random values separated by 2MHz?</p>
+
+</blockquote><blockquote>
+''2015-12-29 at 2:57am UTC, Anonymous wrote:''
+<p>OK, by systematically going through both center freqs and all message types, I found mine is sending out SCM+ (maybe other types as well). Also, "EndpointID" seems to be unique and presumably "EndpointType" is the service type.</p>
+
+</blockquote><blockquote>
+''2015-12-29 at 5:00am UTC, bemasher wrote:''
+<p>The "type" field doesn't necessarily mean the same thing between the different message types.</p><p>SCM: Type<br>SCM+: EndpointType<br>IDM: ERTType<br>R900: N/A (not part of ERT protocol and should only be water meters)</p><p>The log statements at the beginning of each execution of rtlamr reported incorrect values since the -centerfreq flag didn't update the packet configuration. I've just pushed a fix for this: <a href="https://github.com/bemasher/rtlamr/commit/206c0dc5b3d1030019902b8290ffd19dba20c123" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/commit/206c0dc5b3d1030019902b8290ffd19dba20c123">206C0DC</a>.</p><p>To figure out which messages are associated with your meter, there should be a ERT type and ID label on the face of your meter in the format "## ##########". The first pair of digits is the endpoint type of your meter, the 10 digit ID is your meter's ID. If you know the ID of your meter you can use -filterid=########## along with the -msgtype flag.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-12-11 at 1:24am UTC, Anonymous wrote:''
+<p>I just bought an NooElec NESDR XTR. I have it working and I am able to receive only one water meter somewhere in my area. I have an Itron 100W water meter but I think it's the plus model. I am not able to pick up my own meter with rtlamr. The documentation for my meter says it sends out SCM+ . I am not sure what the + version adds. The detailed info on my meter is below (printed on the front of it):</p><p>FCC ID: EWQ100WD<br>IC: 864D-100WD<br>MODEL: 100WRD<br>11/05/14<br>ERW-1300-313<br>100W-R+</p><p>Is this meter compatible with rtlamr? I might need to change the center frequency but I'm not sure.</p>
+<blockquote>
+''2015-12-11 at 1:53am UTC, bemasher wrote:''
+<p>SCM+ isn't currently supported because I've not yet gotten any good signal captures for it. It should use the same modulation scheme and bitrate as the rest of the ERT protocol. 100W+ meters also possibly use FSK modulation for their network interval messages, which RTLAMR doesn't support and likely never will.</p><p>If you can create a signal capture that has decent reception of your water meter and verify this by finding the OOK message somewhere in the capture using baudline or audacity I'd be glad to take a look at it and implement a decoder for it.</p><p>rtlsdr -f 912600000 -s 2359296 output.bin</p><p>The above command will capture at an appropriate sample rate near the frequency your meter might be transmitting, you'll probably have to try a few captures at different frequencies to catch one of the messages.</p><p>To view in audacity: File -&gt; Import -&gt; Raw Data...<br>Unsigned 8-bit PCM<br>No endianness<br>2 Channels (Stereo)</p><p>Depending on how long you capture for you may need to zoom in on the time axis a bit to find the message.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-11-10 at 2:57am UTC, johnloverso wrote:''
+<p>Can the logic for opening the logfile be switched to append to an existing logfile?  I switched back from redirecting the output to using -logfile, and lost some data when it truncated the file.</p>
+<blockquote>
+''2015-11-10 at 3:00am UTC, bemasher wrote:''
+<p>You'll just need to be careful about how you use it, I'm tempted to remove the -logfile flag altogether since it is duplicating functionality you get by default.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-11-05 at 1:58am UTC, disqus_wr6yibQonW wrote:''
+<p>I have a Landis + Gyr model 40-1563 FCCID R7PEG1R1S2. I have setup youre software and have it working I think, but cant seem to pickup any signals. I do see what looks like blips going out in SDRsharp however. Is my unit compatible with rtlamr?</p>
+<blockquote>
+''2015-11-06 at 1:00am UTC, bemasher wrote:''
+<p>I don't believe any of the Landis+Gyr AX-SD or AXR-SD models are compatible, they use an different protocol which I can't find any good information on. It would be cool to listen to these as they participate in a mesh network and it would be easy to listen to hundreds//thousands of meters with access to only one.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-10-20 at 2:48am UTC, philcanman wrote:''
+<p>First off, is there a forum that discusses the ins and outs of this program?  I am trying to use it with the recommended electric meter and I am not receiving any messages.  I am using the sample file option but it is 0 bytes at all times.  Is the signal even making it to the program?  SDR# works just fine and I have calibrated my tuner ppm with a local weather station.  Really don't know where to go from here and would love any assistance you or the community can provide.</p><p>####@server:~/gocode/bin$ ./rtlamr -freqcorrection 67<br>21:44:12.564675 decode.go:83: CenterFreq: 912600155<br>21:44:12.564820 decode.go:84: SampleRate: 2359296<br>21:44:12.564840 decode.go:85: DataRate: 32768<br>21:44:12.564855 decode.go:86: SymbolLength: 72<br>21:44:12.564869 decode.go:87: PreambleSymbols: 21<br>21:44:12.564882 decode.go:88: PreambleLength: 3024<br>21:44:12.564895 decode.go:89: PacketSymbols: 96<br>21:44:12.564909 decode.go:90: PacketLength: 13824<br>21:44:12.564922 decode.go:91: Preamble: 111110010101001100000<br>21:44:12.565466 recv.go:71: GainCount: 29</p><p>I do not recieve any output after this...</p><p>RTL_TCP (output)</p><p>Found 1 device(s):<br>0:  Realtek, RTL2838UHIDIR, SN: 00000001<br>Using device 0: Generic RTL2832U OEM<br>Found Rafael Micro R820T tuner<br>Tuned to 100000000 Hz.<br>listening...<br>Use the device argument 'rtl_tcp=127.0.0.1:1234' in OsmoSDR (gr-osmosdr) source<br>to receive samples in GRC and control rtl_tcp parameters (frequency, gain, ...).<br>client accepted!<br>set freq correction 67<br>set freq 912600155<br>set sample rate 2359296<br>set gain mode 0</p><p>Thanks in advacne for any advice given.</p>
+<blockquote>
+''2015-10-20 at 2:56am UTC, bemasher wrote:''
+<p>This tells me that your meter is either not compatible (what is your meter's model # and fcc id?) or your meter is not configured to transmit SCM messages, it may be only configured to transmit IDM messages. Try with -msgtype=idm.</p><p>RTLAMR is also oblivious to the frequency a message is transmitted on so long as it falls within the ~2.4MHz bandwidth being sampled, it should be decoded, because of this you can probably skip the frequency correction.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-09-13 at 11:01pm UTC, jeffdcalusinski wrote:''
+<p>Hey bemasher thanks for all of your work. I have been playing around with your stuff and I feel it has a lot of potential. I am trying to get rtlamr to work with my Badger water meter. I found the FCC ID GIF2002A and it indicates they transmit on 916.45Mhz. When I tune gqrx to that frequency, I don't see much, but at 916.466Mhz there seems to be a constant signal. All other frequency around that area are empty. So I feel, 916.466 is the best candidate. Unfortunately, when I tune rtlamr to that 916.466Mhz, nothing seems to get decoded.</p><p>I don't see any real comments on the internet (i.e. google) about the GIF2002A. I have searched the Badger site and come to the conclusion my unit is the RTR Model 70 with an Integral transmitter. It is transmitting every 4 seconds using a bubble up technique. Considering all of the homes in my area are all using this same type of meter, it would explain why I see a constant signal.</p><p>I feel I am very close to decoding, but I am not sure what else I can do to get the signal decoded. I see no output from rtlam, except for the following:</p><p> ./rtlamr -centerfreq=916466000 <br>17:59:28.397020 decode.go:83: CenterFreq: 912600155<br>17:59:28.397283 decode.go:84: SampleRate: 2359296<br>17:59:28.397294 decode.go:85: DataRate: 32768<br>17:59:28.397300 decode.go:86: SymbolLength: 72<br>17:59:28.397306 decode.go:87: PreambleSymbols: 21<br>17:59:28.397312 decode.go:88: PreambleLength: 3024<br>17:59:28.397318 decode.go:89: PacketSymbols: 96<br>17:59:28.397323 decode.go:90: PacketLength: 13824<br>17:59:28.397329 decode.go:91: Preamble: 111110010101001100000<br>17:59:28.397691 recv.go:70: GainCount: 29</p><p>BTW, the centerfreq show up propertly on the rtl_TCP process, so I am not worried about it not match above in the decode.go.83: message.</p><p>My question to you: What can I do to help debug why my signal isn't being decoded? I have validated my setup works with RTLSDR, since I am able to listen to the local police station. My guess is rtlamr can't decode the signal, but not 100% sure.</p><p>Thanks in advance<br>Cheers<br>-Jeff</p>
+<blockquote>
+''2015-09-13 at 11:24pm UTC, bemasher wrote:''
+<p>There's a good chance your meter's protocol isn't supported. If it is, you generally don't want to tune directly to the frequency you're trying to listen to since the rtlsdr has a DC offset, try tuning to either side of the signal in question by 500kHz or so if your sample rate is &gt;1MHz.</p>
+
+</blockquote><blockquote>
+''2016-10-19 at 4:48pm UTC, disqus_vFfNnVuj74 wrote:''
+<p>@jeffdcalusinski:disqus  <br>Did you ever get this to work with your badger meter? I have the same water meter and was curious if I could also start to read my water meter.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-09-12 at 4:45am UTC, montefreeman wrote:''
+<p>I got it up and running on my Mac, running OS X 10.10.5 (Yosemite), using your pre-compiled binaries and using a NooElec RTL-SDR dongle.</p><p>I'm seeing anywhere from as few as 10 to as many as 22 different unique SCM IDs.  In my area, they all appear to be Type 12 natural gas meters.</p><p>My electric meter  must be in a different frequency range or using a different protocol.  It's label says it's a "FlexNet Model 530X Sensus SmartMeter".<br>Where my natural gas meter has "Itron" on it, my electric meter has "iCON" instead.</p>
+
+</blockquote>
+
+<blockquote>
+''2015-09-11 at 4:07am UTC, montefreeman wrote:''
+<p>Has anyone tried to build the rtlamr package on under Mac OS X?</p>
+<blockquote>
+''2015-09-11 at 4:27am UTC, bemasher wrote:''
+<p>Yes, I've cross-compiled binaries for all platforms and architectures go supports. Take a look at the release page: <a href="https://github.com/bemasher/rtlamr/releases" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/releases">https://github.com/bemasher...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-08-24 at 8:31pm UTC, domeniccalla wrote:''
+<p><nowiki>[Comment Deleted]</nowiki></p>
+
+</blockquote>
+
+<blockquote>
+''2015-08-05 at 7:16pm UTC, Anonymous wrote:''
+<p>Thanks for the help Bemasher.</p><p>I've since found more activity outside the default range of Type 13 devices (and default rtlamr setting).  I'm using the pre-built Windows binaries.</p><p>I noticed in an earlier comment that you stated rtlamr does not change the frequency provided by -centerfreq.  Is there a line of GoLang that changes the frequency?  Thanks!</p><p>C:\Users\_\Desktop\RelWithDebInfo\rtl-sdr-release\x64&gt;rtl_tcp.exe -f 905000000</p><p>Found 1 device(s):</p><p>  0:  Realtek, RTL2838UHIDIR, SN: 00000001</p><p>Using device 0: Generic RTL2832U OEM</p><p>Found Rafael Micro R820T tuner</p><p>Tuned to 905000000 Hz.</p><p>listening...</p><p>Use the device argument 'rtl_tcp=127.0.0.1:1234' in OsmoSDR (gr-osmosdr) source</p><p>to receive samples in GRC and control rtl_tcp parameters (frequency, gain, ...).</p><p>client accepted!</p><p>set freq 912600155</p><p>set sample rate 2359296</p><p>set gain mode 0</p>
+<blockquote>
+''2015-08-05 at 10:57pm UTC, bemasher wrote:''
+<p>That may have been out of context. The -centerfreq flag does change the frequency the dongle is tuned to, but only once at startup. It won't automatically hop along with a meter or perform scanning by hopping to several frequencies.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-08-03 at 6:42pm UTC, atdtatz wrote:''
+<p>I have a few registers that I am looking to pull the reading strings from which are currently not supported. How do you recommend using the samplefile output most efficiently to see the reads? hd or xxd? Thanks!</p>
+<blockquote>
+''2015-08-04 at 12:07am UTC, bemasher wrote:''
+<p>The samplefile flag outputs the raw IQ signal received from the radio. Depending on the protocol you're interested in decoding it's generally non-trivial to extract the decoded bits out of the signal. If you want a way to view the received signal, programs like Audacity and baudline are useful for that.</p><p>I'll look into adding a "raw" encoder that just outputs a hexadecimal representation of the decoded bits without slicing anything up into fields for each message.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-07-23 at 3:27pm UTC, jbags81 wrote:''
+<p>Having some good fun capturing my meters output with your software, Thanks!</p><p>I noticed though, that the reported consumption isn't on par with what my meter shows or the recent water bill I received last month? Is there a parameter I need to set to compute the consumption differently?<br>I am capturing Neptune r900 signals with a nooelec R820T2</p>
+<blockquote>
+''2015-07-23 at 11:32pm UTC, bemasher wrote:''
+<p>If you can provide me with log output for a few hours worth of data, I can take a look at it. The R900 protocol isn't well supported, the mechanics of decoding it work decently, but the structure and meaning of the packets isn't well known.</p>
+
+</blockquote><blockquote>
+''2015-07-31 at 5:50am UTC, ericsandeen wrote:''
+<p>Dumb question: You are looking for meter IDs that match the one in your house, right?  The consumptions in the screencap are bouncing around, so I assume they are from several different meters...</p>
+
+</blockquote><blockquote>
+''2015-07-31 at 1:24pm UTC, bemasher wrote:''
+<p>There are at least two different messages R900 meters might broadcast, and I imagine it's possible for them to be configured to use both on a regular basis, just like many of Itron's power meters are configured to transmit IDM and SCM messages.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-07-11 at 9:55pm UTC, steve_burg wrote:''
+<p>Great project. I am trying to read data from Orion Badger Meters (<a href="https://fccid.io/GIF2006B#axzz3R4fF1qlj)" rel="nofollow noopener" title="https://fccid.io/GIF2006B#axzz3R4fF1qlj)">https://fccid.io/GIF2006B#a...</a> and moving the centerfreq around I get lots of lines in rtl_tcp that look like: "ll+, now 1" or "ll-, now 0" but never see anything in the rtlamr screen. Is there something simple I am not getting? Or is this just a meter that uses a protocol that isn't currently supported?</p>
+<blockquote>
+''2015-07-12 at 12:12am UTC, bemasher wrote:''
+<p>The ll- and ll+ messages mean that rtlamr isn't consuming samples from rtl_tcp fast enough, with the latest version of the software you can try enabling decimation to reduce the cpu load. The higher the decimation factor the lower the cpu load, try these values to find one that works best for you (assuming your symbol length is set to 72): 2,3,4,6,8,9,12,18,24</p><p>Looking at the test report, it doesn't appear to be an ERT compatible meter. I'll look into the protocol if i can find it and see if it's reasonable to add to rtlamr.</p>
+
+</blockquote><blockquote>
+''2015-07-12 at 12:27am UTC, bemasher wrote:''
+<p>I've read up some more on the Recordall (RTR) transmitters that Badger provides, they appear to be ERT compatible but from the few photos i've found they don't indicate where on the meter the ERT ID or Type are listed.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-07-08 at 4:04am UTC, johnloverso wrote:''
+<p>I've added a "-unique" flag to my fork to suppress printing duplicate values from the same meter.  I've opened a pull request for it.</p>
+
+</blockquote>
+
+<blockquote>
+''2015-05-10 at 8:29pm UTC, kandiklover wrote:''
+<p>Dude no way, my meter is the exact same c1sr. Had no idea it was a wireless, in california where I used to live they would have an antenna on top of the box. Now just to figure out how to get this software running on windows. Wish it was just a .exe or sdrsharp plugin.</p>
+<blockquote>
+''2015-05-10 at 8:32pm UTC, bemasher wrote:''
+<p>It is just an executable, well two of them:</p><p><a href="http://sdr.osmocom.org/trac/attachment/wiki/rtl-sdr/RelWithDebInfo.zip" rel="nofollow noopener" title="http://sdr.osmocom.org/trac/attachment/wiki/rtl-sdr/RelWithDebInfo.zip">http://sdr.osmocom.org/trac...</a></p><p><a href="https://github.com/bemasher/rtlamr/releases" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/releases">https://github.com/bemasher...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-05-05 at 10:21am UTC, disqus_GUCtE41lg2 wrote:''
+<p>I am new to SDR and the Networking protocols.<br>I have the nooElec NESDR Nano DVB-T USB 2.0<br>I run the rtl_tcp first then the rtlamr. The then rtl_tcp crashes.<br>I am seeing the errors listed below.  I removed the multitude of duplicates, it was too long to post.<br>Any ideas how to get this working?</p><p>Thanks,</p><p>Found 1 device(s):</p><p>0: , , SN:<br>Using device 0: Generic RTL2832U OEM<br>rtlsdr_write_reg failed with -2<br>Resetting device...<br>rtlsdr_write_reg failed with -2<br>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2<br>rtlsdr_read_reg failed with -2<br>rtlsdr_write_reg failed with -2<br>No supported tuner found<br>rtlsdr_demod_write_reg failed with -2<br>rtlsdr_demod_read_reg failed with -2<br>Enabled direct sampling mode, input 1<br>rtlsdr_demod_write_reg failed with -2<br>rtlsdr_demod_read_reg failed with -2<br>WARNING: Failed to set sample rate.<br>rtlsdr_demod_write_reg failed with -2<br>rtlsdr_demod_read_reg failed with -2<br>WARNING: Failed to set center freq.<br>rtlsdr_write_reg failed with -2<br>rtlsdr_write_reg failed with -2<br>listening...</p><p>Use the device argument 'rtl_tcp=127.0.0.1:1234' in OsmoSDR (gr-osmosdr) source</p><p>to receive samples in GRC and control rtl_tcp parameters (frequency, gain, ...).I am new to SDR and the Networking protocols.</p>
+<blockquote>
+''2015-05-05 at 1:47pm UTC, bemasher wrote:''
+<p>The errors just mean you need to install the WinUSB driver for your radio using zadig: <a href="http://zadig.akeo.ie/" rel="nofollow noopener" title="http://zadig.akeo.ie/">http://zadig.akeo.ie/</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-05-05 at 10:13am UTC, disqus_GUCtE41lg2 wrote:''
+<p>I am new to SDR and the Networking protocols.</p><p>I have the nooElec NESDR Nano DVB-T USB 2.0</p><p>I run the rtl_tcp first then the rtlamr.  The then rtl_tcp crashes.</p><p>I am seeing the errors listed below. <br>Any ideas how to get this working?</p><p>Thanks,</p><p>Found 1 device(s):</p><p>  0:  , , SN:</p><p>Using device 0: Generic RTL2832U OEM</p><p>rtlsdr_write_reg failed with -2</p><p>Resetting device...</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_read_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_read_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_read_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_read_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>No supported tuner found</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>Enabled direct sampling mode, input 1</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>WARNING: Failed to set sample rate.</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>rtlsdr_demod_write_reg failed with -2</p><p>rtlsdr_demod_read_reg failed with -2</p><p>WARNING: Failed to set center freq.</p><p>rtlsdr_write_reg failed with -2</p><p>rtlsdr_write_reg failed with -2</p><p>listening...</p><p>Use the device argument 'rtl_tcp=127.0.0.1:1234' in OsmoSDR (gr-osmosdr) source</p><p>to receive samples in GRC and control rtl_tcp parameters (frequency, gain, ...).</p>
+
+</blockquote>
+
+<blockquote>
+''2015-04-18 at 9:34pm UTC, bellboy_tech wrote:''
+<p>This project is incredible!!  Thank you!!</p><p>My Schlumberger R300 transmits between 45 and 75 messages per minute.  The rate is nowhere near constant. Very often rtlamr produces three identical messages per second, and sometimes it goes quiet for 6 seconds.</p><p>The precision of the consumption value seems to be in Kwh with no decimal.  Basically we get the same Consumption value for hours. With everything on in the house we will get three increments max on consumption in an hour.</p><p>I was hoping that I would be able to determine better consumption detail based on the message rate.</p><p>Would you know the purpose/logic of the message rate?</p><p>Does the message rate vary because of repeat/collisions?</p>
+<blockquote>
+''2015-04-19 at 8:04am UTC, bemasher wrote:''
+<p>Some quick research shows that the R300 probably also transmits IDM messages which provide historic data. You might try listening to those using the flag: -msgtype=idm</p><p>The Itron C1SC's IDM messages report historic data in 5 minute intervals, i wouldn't be surprised if the R300 was the same but you'll have to record several hours worth to be sure.</p><p>Does the consumption value in SCM messages match the display on the meter exactly or do they have extra digits on the end?</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-04-03 at 4:18pm UTC, Anonymous wrote:''
+<p>Doug,<br>Nice capability you have built here.  I have an SDR on order and will bury into it next week when it arrives.  I am running RPi Arch which will bring in its own set of possible issues, but will be happy to test it out there for you.<br>I'm trying to read an Itron C1SR electric and an Itron 40GB gas meter.  I see both are on your list, but I havent been able to find if mine are in bubble-up mode or wake-up.  I sat for a few minutes with an old handheld scanner and got a couple places where it broke squelch, but cant tell what is causing that.  It could be a neighbors baby monitor or something.<br>In the case of needing to wake it up, have you looked in to this?  I was thinking of something like Pirate radio to send the wakeup, but that only goes up to 250MHz.  I'm sure there's something I could do.  Just wondering if anyone had tried to crack that.</p>
+<blockquote>
+''2015-04-03 at 11:45pm UTC, bemasher wrote:''
+<p>I've done some research on triggering a wake-up but my findings suggest that it would be frowned upon or illegal for a number of reasons.</p><p>Most of the information I've found suggests that it is a simple OOK signal transmitted somewhere north of the 902-928 MHz ISM band. It would be relatively easy to replicate using an SDR or even some simple hardware but finding out exactly which frequency your meter is configured to listen for might be difficult.</p><p>Reasons you probably don't actually want to do this:<br>1. You can't guaranty you aren't also waking up other meters in the area and most meters configured for wake-up are battery powered without the intention for those batteries to ever be replaced throughout the life of the meter. Waking up these meters more often than the utility planned will significantly reduce the expected lifetime of the meter and increase the cost to the utility maintaining them.<br>2. Most of the info I've found on the wake-up signal says that it is outside of the 902-928 MHz ISM band and would require a permit/license from the FCC to transmit legally.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-04-03 at 5:27am UTC, Anonymous wrote:''
+<p>Hi Bemasher,</p><p>Thanks for sharing this code. I am using a nooelec nano rtl-sdr which is a generic RTL2832U. I am trying to read my water meter and have success in reading multiple meters, but don't seem to know which one is mine. I have read the analog gauge readings and know what my consumption is over a fixed period (e.g. 1 day), but none of the rtlamr readings are similar to the gauge reading, nor are the difference in measurement similar to my gauge observations. Sample of our rtlamr configuration and a received scm message through rtlamr is pasted below. I know we have an itron 100WD endpoint connected to a badger RTR water meter. We have scanned centerfreq 902-928 Mhz but don't find any numbers that look similar to my actual consumption, or the delta change in rtlamr values don't compare to the change in actual gauge readings. My question to you is,<br>1) How does one identify his/her own water meter reading through rtlamr. Is the serial number on equipment the same as the id in the scm message?<br>2) Do I have to do any specific configuration to tune to my meter?<br>3) Should I get readings that are exactly the same as my analog gauge, or will it be different, in which case will the change in readings be the same as my change in actual consumption.</p><p>I understand that the readings may be different from the actual gauge, but I was hoping atleast the change in readings will be similar to my actual change in gauge readings. Can you please throw some light, if you can on this problem.</p><p>---------------------<br>Configurations:</p><p>21:35:30.280320 decode.go:42: BlockSize: 2048<br>21:35:30.289232 decode.go:43: CenterFreq: 918600155<br>21:35:30.289546 decode.go:44: SampleRate: 1572864<br>21:35:30.292942 decode.go:45: DataRate: 32768<br>21:35:30.293256 decode.go:46: SymbolLength: 48<br>21:35:30.293487 decode.go:47: PreambleSymbols: 21<br>21:35:30.293707 decode.go:48: PreambleLength: 2016<br>21:35:30.293934 decode.go:49: PacketSymbols: 96<br>21:35:30.294163 decode.go:50: PacketLength: 9216<br>21:35:30.294381 decode.go:51: Preamble: 111110010101001100000<br>21:35:30.301609 recv.go:69: GainCount: 29</p><p>One of the Sample Readings through rtlamr:</p><p>{Time:2015-04-02T21:37:58.098 SCM:{ID:23375803 Type:13 Tamper:{Phy:00 Enc:00} Consumption:  132346 CRC:0xBF25}}</p><p>----------------------</p><p>Thanks.<br>Rajat</p>
+<blockquote>
+''2015-04-03 at 11:29pm UTC, bemasher wrote:''
+<p><nowiki>[Comment Deleted]</nowiki></p>
+
+</blockquote><blockquote>
+''2015-04-03 at 11:30pm UTC, bemasher wrote:''
+<p>Meters usually have separate ID's for billing and for AMR. In the case of Itron's ERT protocol, the ID's are commonly printed on the face of the device as a 2-digit ERT type and a 10-digit ERT ID. For example the ERT Type and ID for this meter is 07 and 17571172. The format seen in the photo seems to be pretty commonly used on all types of ERT-capable meters.</p>
+
+</blockquote><blockquote>
+''2015-04-03 at 11:35pm UTC, bemasher wrote:''
+<p>As far as differences in readings between analog displays and the consumptions reported by rtlamr, you'll need to know the units that are reported on both. For example, my SK9C1A-3 reports kwh on the display and transmits hundredths of a kwh via ERT.</p><p>To figure out what frequencies your meter may be transmitting on you'll need to know the FCC ID of the ERT module your meter has been fitted with. From there you can look up it's operating frequencies and sometimes whether it is ERT capable or not. The Itron 100WD is probably ERT capable, but I'd need to know it's exact FCC ID to know for sure. Itron also has OpenWay which is ZigBee based and incompatible with rtlamr.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-03-10 at 2:36am UTC, teedo757 wrote:''
+<p>Trying to use this on windows and the first thing I noticed from the windows binary above was that it was missing msvcr100.dll. I was able to find it but when I run</p><p>rtlamr.exe (after starting rtl-tcp.exe) it hangs at GainCount:29. I am runng the .06 version of rtlamr. Anyone know what might be causing the hang? BTW rtl-tcp seems to be happy, no errors showing up. Thanks</p>
+<blockquote>
+''2015-03-10 at 3:28am UTC, bemasher wrote:''
+<p>To my knowledge rtlamr has no external dependencies, but I haven't been able to test rtlamr on a pristine Windows install. I believe the pre-built rtlsdr binaries require a Visual C++ redistributable package though.</p><p>Rtlamr begins listening after some state information is logged, the last statement being the GainCount your particular dongle supports. If nothing is displayed after this point, no valid messages have been received. You may try listening for a different message type using -msgtype=idm or -msgtype=r900.</p><p>You may also want to write a script to try listening on various frequencies between 902 MHz and 928 MHz using the centerfreq flag like -centerfreq=916000000. To make this simpler you may also want to use the -duration flag to specify how long to listen for before exiting, -duration=30m would listen for 30m and exit.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-03-09 at 6:49pm UTC, michaelmaryka wrote:''
+<p>Hi BEMASHER. Thank you for all the effort and time that you have put into RTLAMR <br>and being willing to share it with SDR beginners like me. I hope someone will be <br>able to help me with some of the rtlamr options.</p><p>I am running rtlamr on Vista with either a NESDR Mini 2 or E4000 SDR dongle. I am <br>having great trouble getting any more than 1 SCM messages to show up after hours <br>of monitoring. I have received 5 messages all with different ID numbers and mostly <br>Type 1 and 15. Electric meters in my area are ITRON ID:SK9AMI7 IC:864G-AMI7 TYPE <br>C2SOD</p><p>I have tried various settings of -tunergain, -centerfreq and -freqcorrection with <br>no difference in reception. Using HDSDR I believe I am seeing ERT messages mostly <br>in the 915MHZ to 920MHZ range. I have also tried different versions of rtlamr. Any <br>help you can give me on setting the -tunergain and -centerfreq parameters would be <br>very helpfull.</p><p>I have very little programming knowledge but looking at the source code it appears <br>that rtlamr only looks at only certain channel frequencies out of the 80 possible <br>channels between 908MHZ to 923.8MHZ. Can you please explain ;-)</p><p>I am getting a symbol length of 72 and sample rate of 2.392064MHZ perhaps I need <br>to change that. Maybe I just need a stronger signal although I am only 8 feet away <br>from my meter (which I don't believe I have seen yet!)</p><p>Hope someone can help.</p><p>Thank you</p>
+<blockquote>
+''2015-03-10 at 3:16am UTC, bemasher wrote:''
+<p>The AMI7 module actually contains two radios. One ERT compatible that operates between 909.6 MHz and 921.8 MHz. The other is a ZigBee radio that uses Itron's OpenWay protocol which isn't supported by rtlamr. The test documents available from the FCC don't specify whether the module can be configured to use one or both of the radios but I imagine it can be.</p><p>The default gain settings rtlamr will use if unspecified are as sensitive as possible, the modulation isn't particularly sensitive to being overpowered so you should be able to leave them as is. Frequency correction adjusts for inaccuracies in the main oscillator of the radio itself, you shouldn't have to adjust it unless you can calibrate it against a known frequency reference.</p><p>The center frequency specifies the frequency to park the radio on and listen at, for your meter anything between -centerfreq=909600000 and -centerfreq=921800000 should work. If your meter is configured to use the ERT compatible radio then anywhere in that range should pick up SCM messages if your meter is configured to transmit them. Rtlamr is frequency agnostic, so long as your meter is transmitting SCM or IDM messages at the correct data rate and you've chosen a center frequency that your meter is transmitting on, rtlamr will receive them.</p><p>The symbol length specifies how many samples per symbol you want to receive. The symbol length and sample rate are mutually exclusive: you can specify one or the other, preferably symbol length since it determines the sample rate for you to achieve an integral number of samples per symbol. The more samples per symbol the higher your sample rate and wider the bandwidth. Keep in mind you can't go much higher than 2.4MHz before samples will be dropped in rtl_tcp. So using symbol lengths of 72 or 73 should be sufficient for most purposes unless you know exactly which frequency your meter will always transmit on. If you do know which frequency it will always transmit on you can shorten the symbol length to reduce cpu usage.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-03-08 at 1:03am UTC, Anonymous wrote:''
+<p>How do I get rtlamr to work on Windows 8.1 64-bit?  I'm completely new to coding, but not with SDRs, any chance of an instructional video tutorial?</p>
+<blockquote>
+''2015-03-08 at 7:33am UTC, bemasher wrote:''
+<p>If you've already got the WinUSB drivers installed for your dongle it's as simple as firing up an instance of rtl_tcp and in another command prompt an instance of rtlamr. You can download a binary release of rtlamr for your platform and architecture from: <a href="https://github.com/bemasher/rtlamr/releases/" rel="nofollow noopener" title="https://github.com/bemasher/rtlamr/releases/">https://github.com/bemasher...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-02-16 at 11:48pm UTC, svedala66 wrote:''
+<p>Great project, and handy in my situation, thanks !<br>As I am just about getting going here,  I am seeing the following output on std as I fire up rtl_tcp<br>Any ideas before I starting looking around the source ?<br>Thanks</p>
+<blockquote>
+''2015-02-17 at 3:18am UTC, ericsandeen wrote:''
+<p>I think you may need a newer version of libusb.  I ... think I hit this once, and resolved it with newer libusb.</p>
+
+</blockquote><blockquote>
+''2015-02-17 at 3:19am UTC, svedala66 wrote:''
+<p>Update on my own question. Turned out that I had to use Zadig utility to replace the Windows driver so the RLTSDR driver could access the dongle. Works like a charm now....</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-02-14 at 11:00pm UTC, chaplijt wrote:''
+<p>What is status of <br>There’s now experimental support for meters with R900 transmitters!<br>john</p>
+<blockquote>
+''2015-02-15 at 4:56am UTC, bemasher wrote:''
+<p>Experimental as in the preamble, decoding, packet length, error checking and basic packet structure are known and implemented. I don't have physical access to one of these meters so I can't guaranty anything about it's ability to decode messages. A few of the fields have unknown meanings as well and are labeled as such.</p>
+
+</blockquote><blockquote>
+''2015-02-16 at 8:10pm UTC, ericsandeen wrote:''
+<p>I have one such meter, and I think I've decoded the flags, for what it's worth - they tell you things like leak rate and backflow and days of no use.  But if what you are primarily interested in is the consumption number, that seems to be crystal-clear and correct in the current version.</p>
+
+</blockquote><blockquote>
+''2015-03-03 at 2:04am UTC, chaplijt wrote:''
+<p>having trouble with the go (1.2)command to download. getting error with gopath  but it seems to be set when I do go env.  it says gopath is set to GOPATH="/bin/rtlamr".  I set this with an export  prior to use. Is there somewhere else it should be set or set to something else?  appreciate the help  Linux  mint  (infrequent Mint user)</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-02-10 at 4:25am UTC, jplemelin wrote:''
+<p>Hi,<br>During the last two weekends I setup a RaspberryPi to run rtlamr and upload data:<br>-My power meter to <a href="http://data.sparkfun.com" rel="nofollow noopener" title="data.sparkfun.com">data.sparkfun.com</a> (<a href="http://goo.gl/j23bPx" rel="nofollow noopener" title="http://goo.gl/j23bPx">http://goo.gl/j23bPx</a> );<br>-And all other meters that i received to a spreadsheets in google doc (<a href="http://goo.gl/EXwq2eI" rel="nofollow noopener" title="http://goo.gl/EXwq2eI">http://goo.gl/EXwq2eI</a> );<br>I also create some chart with Google Visualization API in JavaScript: <a href="http://goo.gl/OCQwMp" rel="nofollow noopener" title="http://goo.gl/OCQwMp">http://goo.gl/OCQwMp</a><br>Keep in mind this is work in progress, this is my first attempt to make some chart.</p><p>My next step:<br>Find the right frequency of my power meter in order to reduce the CPU usage RaspberryPi, it's always almost at 95-100%.. I guess it's why i miss some SCM messages (It got to many data to analyse..)</p>
+<blockquote>
+''2015-02-10 at 4:46am UTC, bemasher wrote:''
+<p>If your power meter with a SK9C1A-3 transmitter you can use the experimental FHSS branch of the repository. It will listen for messages from a specific meter and hop to new channels every time it receives one, when the hopping pattern's period is up it will tune to channels previous messages were received on to build up the hopping pattern.</p><p>This requires using symbol length of a particular value so the channels occupy specific frequencies relative to the center channel and sample rate. This is also a bit more expensive in terms of resources since it needs to do a series of short hard-coded FFT's on each valid message received to determine the channel it was received on.</p><p>In some basic testing it takes around 2.5 hours to determine the hopping pattern of my meter from a cold start with no knowledge of it's pattern. Unfortunately I don't think this feature will ever make it to a stable release as it's hard to generalize to any channel set and hopping pattern. It also requires prior knowledge of the frequencies a meter uses as well as the period of it's hopping pattern.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-02-06 at 3:43pm UTC, jeffmeden wrote:''
+<p>Kudos on such a clean, useful project!  I was wondering if anyone has experience on using the rtlamr tool on an ARM device?  I tried on a 1.2ghz device running ARMEL Linux and it just can't keep up with the decoding at all.  It works enough to get maybe 1 or 2 packets a minute, when normally I am seeing 100-150/min when running it on a x86 linux system. I have tried turning down the buffering, LL size, and tweaking the options that sound cpu-heavy but I get no better results. Are there any optimizations for ARM systems in rtlamr or rtl_tcp? It looks like the rtl_tcp process is running pretty light.  Is Go just not ARM-friendly?</p>
+<blockquote>
+''2015-02-06 at 5:47pm UTC, bemasher wrote:''
+<p>The option which affects performance the most is -symbollength, shorter values require lower throughput to keep up. Keep in mind that shortening the symbol length narrows the bandwidth of received spectrum and you will see fewer messages than with the default symbol length.</p><p>Without specialized code for each of the various architectures DSP is a difficult thing to write efficiently and portably.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-01-27 at 5:49pm UTC, disqus_g7u5hgz1nE wrote:''
+<p>Great work and thanks for your hours of work it must of taken for this!</p><p>I feel like I am most likely overlooking this, but how do I go about writing the data from a meter to a file with your software?</p>
+<blockquote>
+''2015-01-27 at 6:07pm UTC, ericsandeen wrote:''
+<p>You can just redirect the output to a file, i.e.<br># rtlamr (your options here) &gt; yourfilename</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-01-19 at 5:35pm UTC, casadelgato wrote:''
+<p>Pardon the newbie question - but does it matter which RTL-SDR dongle you get?  I'm looking at buying one of the R820T2 units.  I'm hoping to be able to read my Puget Sound Energy electric meters. "cellnet" units.</p>
+<blockquote>
+''2015-01-19 at 5:42pm UTC, bemasher wrote:''
+<p>It doesn't matter all that much which dongle you get, so long as it is supported by librtlsdr. Unfortunately, Cellnet is not currently a supported protocol.</p>
+
+</blockquote><blockquote>
+''2015-03-09 at 2:43am UTC, bmccoy11 wrote:''
+<p>@bemasher:disqus @casadelgato:disqus -  PSE's CellNet meters, at least the older ones, are compatible! I had to adjust my antenna to pick up signals from my meter, and I'm receiving usage data now with the default settings. Here's a picture of my meter, it's an old ABB/GE meter with a CellNet transceiver retrofitted.<br>CellNet has made lots of different meters, so I'm not sure if your meter uses the ERT protocol. </p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2015-01-18 at 12:39am UTC, helgeweissig wrote:''
+<p>Great project! I recently got into SDR dongles for monitoring a weather station and was looking for other applications. In our area, the utility company uses the Itron C2SODL2 model, which seems to be FCC registered at <a href="http://fcc.io/SK9AMI-4" rel="nofollow noopener" title="http://fcc.io/SK9AMI-4">http://fcc.io/SK9AMI-4</a>. (SK9 and AMI-4 are mentioned on the meter). However, running rtlamr with either the default frequency or 915 MHz, I am not getting any signal after several minutes. Am I being to impatient or am I doing something wrong?</p>
+<blockquote>
+''2015-01-18 at 3:53am UTC, bemasher wrote:''
+<p>You might try listening for IDM messages instead of the default SCM messages with -msgtype=idm. It's possible your meter is configured in wake-up mode which means it remains silent until probed by the reader in which case you may only be able to read the meter when the utility sends a reader out.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-12-21 at 4:09am UTC, jasonmichaelbaumgartner wrote:''
+<p>Excellent project and very useful to monitor energy usage.  Is there a place I can go to donate money to the project?</p>
+<blockquote>
+''2014-12-21 at 9:25am UTC, bemasher wrote:''
+<p>As much as I would like to accept donations for my work, I don't have any rights to the patents this project implements.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-12-19 at 3:38am UTC, Anonymous wrote:''
+<p>Hey Bemasher! Thanks for this project! I've tried a range of frequencies in the 900 - 927 MHz range but rtlamr is not picking up anything. Ordinarily, I would just chalk that up to a protocol mismatch or maybe the meters in this area are not bubble-up types, but when I run rtlamr -samplefile=blah, no data is ever transferred into this file, either (even though I see activity in <a href="http://multimode.py" rel="nofollow noopener" title="multimode.py">multimode.py</a>). Could there be some issue between rtlamr and rtl_tcp that would prevent rtlamr from ever seeing any data at all? I'm using a Nooelec NESDR Mini 2 that I can use fine with <a href="http://multimode.py" rel="nofollow noopener" title="multimode.py">multimode.py</a> (that is, I see signals) and can tune in a normal FM radio station and weather station, so I think it's working. rtl_tcp was installed from source, and so was rtlamr. Any ideas you have would be greatly appreciated!</p><p>Thanks again, I think this project is really cool. It's actually the entire reason why I bought an NESDR.</p>
+<blockquote>
+''2014-12-19 at 5:34am UTC, bemasher wrote:''
+<p>Using -samplefile=blah will only result in data being written if valid messages are received. Rtlamr will remain silent after startup if no messages are received.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-11-14 at 2:28pm UTC, disqus_IbJxz2K1UJ wrote:''
+<p>Very nice work on this project! Is there any way to supply input from an IQ sample file instead of from rtl_tcp? I don't see any command line options, but was wondering if there may be an undocumented option or perhaps some sort of hook in the source code.</p>
+<blockquote>
+''2014-11-14 at 2:35pm UTC, bemasher wrote:''
+<p>There isn't currently support for this, I'll take a look at how much work it will take.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-10-01 at 1:00am UTC, Anonymous wrote:''
+<p>@bemasher:disqus have you tried running the latest release on a Raspberry pi? I used the compiled version and it works but after a few mins the load jumps up to 8-10 and it crashes your program (read timeout).</p>
+<blockquote>
+''2014-10-01 at 2:28pm UTC, bemasher wrote:''
+<p>I haven't gotten to do much testing on an RPi, what symbol length are you using on your RPi?</p>
+
+</blockquote><blockquote>
+''2015-03-20 at 3:13pm UTC, Anonymous wrote:''
+<p>I have the latest release running on a RaspPi 2 and it ran overnight without incident and routinely uploaded data to a google spreadsheet</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-09-30 at 1:01am UTC, rogierversluis wrote:''
+<p>Found my water meter (Sensus Flexnet) with FCC ID SDBWFL2, can't quite make out from the FCC page if it has ERT support.</p><p>It doesn't seem to pick it up with the latest build.</p>
+<blockquote>
+''2014-09-30 at 3:12am UTC, bemasher wrote:''
+<p>Judging from the FCC grants it doesn't look like your meter uses the ERT protocol.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-09-22 at 4:06pm UTC, pierremarcbonneau wrote:''
+<p>Hi all - thanks for all your great work. Monitoring here (Montreal, Canada), I'm getting readings from multiple meters - 5 different meters in the last 8 hours of monitoring (which lead to a little under 900 readings.)</p><p>One of them comes back way more often than the others, and if we can take the Consumption value as an integer; well it would pretty much fit my extrapolation of usage since my last electricity bill.</p><p>However, I couldn't find any ID (on all the stickers of my meter) that match those found by rtl-amr.<br>Problem is.. I have a Focus AXRe-SD with a "Gridstream RF" adaptor; which, I'm guessing now, is not even ERT ?</p><p>So I'm grabbing<br>A) My neighbhours' meters ?<br>B) Possibly Gas meters (I'll check the ID on mine, however, it looks to be older than Joan Rivers, so really doubt mine is wirelessly sending stuff.)</p>
+<blockquote>
+''2014-09-22 at 4:15pm UTC, bemasher wrote:''
+<p>The original patent for this protocol was granted in 1989, so it's possible that it is wireless despite looking old. The adapter may be the device with the ID, look for ##  ########## patterns. The first group is the ERT type and the second group is the ID.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-08-05 at 7:38pm UTC, Anonymous wrote:''
+<p>I have a Focus AXR-SD (Model 560Xz) FCC ID:  SDBLGZ1000</p><p>I found the FCC grants, but can someone confirm it supports ERT?</p><p>Thanks!</p>
+<blockquote>
+''2014-08-06 at 6:58am UTC, bemasher wrote:''
+<p>Doesn't appear to support the ERT protocol. It also skips the majority of the 900 MHz ISM band.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-08-04 at 10:29pm UTC, mksmtr wrote:''
+<p>Impressive work! I live in a 73 meter building and put together some Itron ERT licensed meter reading components from Digi International for billing purposes. Digi's ERT Gateway is great at capturing SCMs but can't receive IDMs. <a href="http://www.gridinsight.com" rel="nofollow noopener" title="www.gridinsight.com">www.gridinsight.com</a> filled the void but no longer has a device available. Though I wish otherwise, I am technically incompetent at hacking at this level. Can anybody help? <br>We're seeking the building's electrical Demand Profile. And capturing the master meter's IDM would be a most effective way.  Thanks!</p>
+
+</blockquote>
+
+<blockquote>
+''2014-08-04 at 1:42pm UTC, christopheresser wrote:''
+<p>Has anyone had any luck reading data from the Silver Springs Network NICs?</p><p><a href="http://www.silverspringnet.com/pdfs/SilverSpring-Datasheet-Communications-Modules.pdf" rel="nofollow noopener" title="http://www.silverspringnet.com/pdfs/SilverSpring-Datasheet-Communications-Modules.pdf">http://www.silverspringnet....</a></p><p>I have a GE I210+ with a Silver Springs NIC 314, FCC ID: OWS-NIC514</p>
+<blockquote>
+''2014-08-04 at 1:54pm UTC, bemasher wrote:''
+<p>From the fcc application, it doesn't look like your NIC supports the ERT protocol.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-07-15 at 8:29pm UTC, jasontaylor7 wrote:''
+<p>Can someone give me some smart meter data?  I need to know the update frequency (time resolution, not transmission often-ness) and # of decimals in the data.  jasontaylor at <a href="http://rcn.com" rel="nofollow noopener" title="rcn.com">rcn.com</a></p>
+
+</blockquote>
+
+<blockquote>
+''2014-07-14 at 9:32am UTC, disqus_NoXvAeZwjk wrote:''
+<p>Very interesting. I tried your software on Windows 8. With my dongle I see several frequencies with some signal in SF bay area. I used SDRsharp to check this. However I do not see any decoded messages after running rtlamr. Is there some way to save data and identify which is correct frequency to tune in? I kept running the software for several hours and attached is screen shot what I see. <br>Thanks.</p>
+<blockquote>
+''2014-07-14 at 9:37am UTC, bemasher wrote:''
+<p>The symbol length option you're using will limit the bandwidth to ~1.33x the expected channel width. The default frequency centers the receiver in a group of channels, not the center of a particular channel.</p><p>You'll want to try using a longer symbol length or figuring out an active channel to set the center frequency properly. Try running rtlamr with it's default settings, if you still get nothing the meters in your area may not be using the expected protocol.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-07-08 at 2:48am UTC, rogierversluis wrote:''
+<p>This library sounds great! In a few weeks I will have a go with it as I will move in a house with a Focus AXR-SD meter.</p>
+<blockquote>
+''2014-08-03 at 6:42pm UTC, wakesurf wrote:''
+<p>were you able to? let me know interested in</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-07-03 at 6:58am UTC, Anonymous wrote:''
+<p>Fantastic project!  I have mine up and running, and am picking what appears to be 13 nearby water meters (type=13).  However, I cannot find my own water meter, which ought to be the strongest signal as the antenna is about 20 feet from it.  It is an Itron water meter.  After giving up looking for an ID number on it, I started playing with my irrigation system and plotting usage on all the visible meters, and I'm sure I'm not seeing it.  Any thoughts on how to troubleshoot my situation?</p>
+<blockquote>
+''2014-07-03 at 7:00am UTC, Anonymous wrote:''
+<p>It's a coincidence that I'm seeing 13 water meters (unique ids) and the water meter identifier is 13.   I know it sounds like I'm confusing the two somehow above, but I'm not.</p>
+
+</blockquote><blockquote>
+''2014-07-03 at 7:34am UTC, bemasher wrote:''
+<p>One thing I've been finding about some of the more obscure ERT transmitters is that they broadcast on wakeup only, which is dependent on the configuration your utility provider does. There are also ERT transmitters which only broadcast FSK messages which rtlamr does not currently support. If the datarate were the same, it would be trivial to add support but I don't believe they are.</p><p>If you can find out what model water meter you have I can see which wireless modules are compatible and figure out if that's why you aren't seeing your own.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-05-13 at 4:18am UTC, ericsandeen wrote:''
+<p>Any idea if Neptune E-coder r900i water meters are something that can be read this way?</p>
+<blockquote>
+''2014-05-13 at 8:40am UTC, bemasher wrote:''
+<p>Some research tells me Neptune R900 based transmitters use a different protocol but operate in the same band.</p><p>FCC Application:<br><a href="https://fcc.io/P2SNTGSRFER900" rel="nofollow noopener" title="https://fcc.io/P2SNTGSRFER900">https://fcc.io/P2SNTGSRFER900</a></p><p>Possibly Relevant Patents:<br><a href="https://www.google.com/patents/US5451938" rel="nofollow noopener" title="https://www.google.com/patents/US5451938">https://www.google.com/pate...</a><br><a href="https://www.google.com/patents/US6710721" rel="nofollow noopener" title="https://www.google.com/patents/US6710721">https://www.google.com/pate...</a></p><p>If you could provide me with a sample dump from rtl_sdr centered between 910 and 920MHz I could look into decoding the protocol. Looks like R900 based meters will transmit every 14 seconds so about a minute or two worth of data should be enough.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-03-22 at 11:58am UTC, Anonymous wrote:''
+<p>Hi, Thanks for doing this.<br>Do you have or do you know of a list of what all the "Commodity Types" are?<br>The only type that I am hearing on the default frequency is "Type:12"  I would like to know if this is electricity or some other metering.</p><p>Thanks<br>D</p>
+<blockquote>
+''2014-03-24 at 8:58pm UTC, tetravaal wrote:''
+<p>I had the same thing.. Type 12 is Natural Gas, at least for me in Oklahoma it is. Funny though.. The gas meters broadcast every 15 seconds.. With no direct power I wouldn't think they would be that chatty. Unfortunately I dont get my rural poco meter to show up. :-(</p>
+
+</blockquote><blockquote>
+''2014-07-03 at 4:32pm UTC, Anonymous wrote:''
+<p>Type 13 appears to be water, at the in the SF Bay area.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-03-18 at 8:13am UTC, disqus_Gr8uDpg5XT wrote:''
+<p>Fabulous work!  I came to your site because I recently had a Flexnet 530X meter installed.  On its particular implementation, it transmits at a fixed frequency of 901.5625MHz and receives from a base station at 940.5625MHz.  In other words, no frequency hopping like on your implementation (the base station is particularly chatty, so I presume it is a polling architecture!).  The license held by the utility literally only covers those two TX and RX frequencies, and I have verified such behaviour in SDRSharp.  <br>Might have to try your code, minus the channel hopping stuff.  Thank you for giving me a starting point!</p>
+<blockquote>
+''2014-03-18 at 10:52am UTC, bemasher wrote:''
+<p>Currently there is no FHSS logic implemented. So as long as you set the center frequency such that your meter transmits within ~1.2MHz of it, you should receive it's messages assuming they use the ERT protocol.</p>
+
+</blockquote><blockquote>
+''2015-06-24 at 2:04am UTC, jorenlove wrote:''
+<p>Hi Mark, did you ever have any luck getting data out of your Flexnet meter? How did you determine the frequencies that it opperates at?</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-03-11 at 5:21pm UTC, Anonymous wrote:''
+<p>Does anyone have a suggestion of how to verify if the meter is actually transmitting?  My meter looks almost identical to the one above.  I have the NooElec NESDR Mini.  I have tested the NESDR using Windows and SDR#.  I was able to receive FM radio and see some emissions in the 910-925 MHz range.  They do not look like the picture below from bemasher below argaldo's comment.<br>I have run rtl_tcp and the rtlamr programs on a Linux machine.  After the initial text, I do not see any results after several minutes.  I have run rtl_tcp on the Linux machine and connected to it from a windows machine running SDR#.  I can receive radio and see the same emissions in the 915 MHz range as before.  I have tried running rtlamr on the windows machine and both rtl_tcp and rtlamr on the windows machine.   I see the same initial text then no results.<br>I have also tried changing the gain parameters in the recv.go file with no success.  I have also stepped the center frequency from 910 MHz to 920 MHz in 1 MHZ steps.  Neither produced results.<br>This has led me to want to verify that the meter is transmitting, but I am not sure what I should see.  If anyone has some suggestions, I would appreciate it.</p>
+<blockquote>
+''2014-03-11 at 5:25pm UTC, bemasher wrote:''
+<p>It's possible that meters in your area have been programmed to only transmit IDM messages. RTLAMR doesn't currently support these messages. You might try recording some samples and viewing the activity in a spectrum viewer like Audacity to see how long the transmissions are and what modulation scheme is being used.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-03-10 at 12:12am UTC, tetravaal wrote:''
+<p>Very neat stuff! I ran into a small snag on windows when running "go get <a href="http://github.com/bemasher/rtlamr" rel="nofollow noopener" title="github.com/bemasher/rtlamr">github.com/bemasher/rtlamr</a>" where it returns "cannot find -LLFTW3". It looks like its complaining that the DLL's that I compiled are incompatible. Did I missing something stupid?</p>
+<blockquote>
+''2014-03-10 at 6:10pm UTC, disqus_gKD3PGrax9 wrote:''
+<p>Did you install fftw from the link:  <a href="http://www.fftw.org/install/windows.html" rel="nofollow noopener" title="http://www.fftw.org/install/windows.html">http://www.fftw.org/install...</a>  If you did, you might have to add the location to the path so the compiler can find it.</p>
+
+</blockquote><blockquote>
+''2014-03-11 at 12:15pm UTC, bemasher wrote:''
+<p>Also make sure that you've set your GOPATH environment variable.</p>
+
+</blockquote><blockquote>
+''2014-11-10 at 11:14am UTC, bemasher wrote:''
+<p>Good news: the FFTW dependency is gone now, check out the pre-built releases as well if you don't want to build from source.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-03-09 at 2:22am UTC, disqus_gKD3PGrax9 wrote:''
+<p>My NooElec RTL-SDR dongle arrived today.  I was able to get this running on OSX with minimal effort.  Looking forward to further info on tracking a single device through its frequency hopping.  I'll probably write a webapp to collect the data and visualize.  Might also see if I can get the data into my home automation system.  Great work!!!</p>
+
+</blockquote>
+
+<blockquote>
+''2014-03-05 at 9:56am UTC, disqus_fHIES1V0gf wrote:''
+<p>Having just gotten things working but curious about log files in a windows environment. Do I understand correctly that the file generated by "rtlamr -samplefile=data/signal.bin" is the same output as in the command prompt but in hex format?  If so how does one read it?</p>
+<blockquote>
+''2014-03-05 at 10:40am UTC, bemasher wrote:''
+<p>No, the example shows the output written to stdout. The samplefile flag simply dumps raw IQ samples received from the dongle for decoded messages to the file specified. The only change this flag has on the logging output is that it will also display byte offsets and message lengths at the end of each log statement pointing to the location of the raw signal in the sample file.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-02-27 at 8:26pm UTC, bobnovell wrote:''
+<p>A couple of questions.  My SDR is on order and while I was waiting, I thought I'd install the SW.  I'm running into the following errors:</p><p>On Debian (Raspberry PI) - I'm getting:<br> "../../go/src/<a href="http://github.com/bemasher/rtlamr/recv.go:301:" rel="nofollow noopener" title="github.com/bemasher/rtlamr/recv.go:301:">github.com/bemasher/rtlamr/...</a> undefined: fftw.HCDFT1DPlan"</p><p>The fftw.go file is present in the ../../go/src/<a href="http://github.com/bemasher/fftw" rel="nofollow noopener" title="github.com/bemasher/fftw">github.com/bemasher/fftw</a> directory.</p><p>Any advice on what the problem might be?</p><p>I also tried it on my Linux Mint 13 (i386) Virtualbox install.  There - I'm getting:<br>"constants.go:61[/tmp/go-build650686484/<a href="http://github.com/bemasher/fftw/_obj/constants.cgo1.go:73" rel="nofollow noopener" title="github.com/bemasher/fftw/_obj/constants.cgo1.go:73">github.com/bemasher/fftw/_o...</a>]: function ends without a return statement"</p><p>May be related to having version 1.0 of go installed, but I can't for the life of me figure out how to update to go 1.1.</p><p>Thanks for any help.</p>
+<blockquote>
+''2014-02-28 at 8:27am UTC, bemasher wrote:''
+<p>You'll want to build it from source if your distributions don't have later versions packaged. The process is fairly straight forward: <a href="http://golang.org/doc/install/source" rel="nofollow noopener" title="http://golang.org/doc/install/source">http://golang.org/doc/insta...</a></p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-02-26 at 6:18am UTC, brycepalmer wrote:''
+<p>Awesome.  Though I can see my water and gas meter, not my electric meter.  Used Mint Linux.</p>
+<blockquote>
+''2014-02-26 at 6:23am UTC, bemasher wrote:''
+<p>There's quite a variety of ways meters can be programmed. Some broadcast continuously at 30 second intervals and some only when prompted to in "bubble-up" mode. I primarily see electric and gas meters in my area. </p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-02-20 at 12:39am UTC, frankandersoniv wrote:''
+<p>I got this working successfully today under WIN7.  I do have a question though. How "Wide" does RTLAMR listen from the center freq?</p>
+<blockquote>
+''2014-02-20 at 1:45am UTC, frankandersoniv wrote:''
+<p>Just read that it uses the max 2.4mhz b/w.</p>
+
+</blockquote>
+</blockquote>
+
+<blockquote>
+''2014-02-16 at 5:42pm UTC, argaldo wrote:''
+<p>Hi, just a quick note to let you know that I've been able to run successfully your project and get readings from the surrounding meters  in my area ( 10s of them ). Thank you very much for making this available.</p><p>Maybe, you should be including additional steps in your README for compiling recv.go into an executable both for windows and Linux for inexperienced people. And also there is some discrepancy between the "rtlamr.exe" and "recv" names in your execution examples. Just my 2 cents. Thanks again.</p>
+<blockquote>
+''2014-02-17 at 2:03am UTC, bemasher wrote:''
+<p>Thanks for the fix. I'll look into simplifying the build instructions. Eventually I'll be able to get OS X instructions up as well. I'm pleased to hear you got it working.</p>
+
+</blockquote>
+</blockquote>
