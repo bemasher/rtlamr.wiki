@@ -19,7 +19,10 @@ A 12 byte message containing only an ID, commodity type, tamper flags and the cu
     <tr><td>Encoder Tamper Flags</td><td>2</td><td></td></tr>
     <tr><td>Consumption</td><td>24</td><td>The current consumption value.</td></tr>
     <tr><td>Meter ID LSB</td><td>24</td><td>24 least significant bits of the ID.</td></tr>
-    <tr><td>Checksum</td><td>16</td><td>A BCH code with generator polynomial: $p(x) = x^{16} + x^{14} + x^{13} + x^{11} + x^{10} + x^9 + x^8 + x^6 + x^5 + x + 1$</td></tr>
+    <tr><td>Checksum</td><td>16</td><td>A BCH code with generator polynomial:<br>
+        <img src="https://raw.githubusercontent.com/bemasher/rtlamr/master/assets/scm_polynomial.svg?sanitize=true"></img>
+
+</td></tr>
 </table>
 
 ## Interval Data Message (IDM)
