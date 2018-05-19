@@ -12,7 +12,7 @@ The ERT protocol is an on-off keyed manchester-coded signal transmitted at bit-r
 
 The signal is made up of interleaved in-phase and quadrature samples, 8-bits per component. The amplitude of each sample is:
 
-![](https://github.com/bemasher/rtlamr/blob/master/assets/complex_magnitude.svg?raw=true)
+![](./assets/complex_magnitude.svg)
 
 To meet performance requirements the magnitude computation is done using a pre-computed lookup table which maps all possible 8-bit values to their floating-point squares. Calculating the magnitude using the lookup table then only involves two lookups, one addition and one square-root.
 
