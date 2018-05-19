@@ -1,4 +1,4 @@
-![](https://github.com/bemasher/rtlamr/blob/master/docs/assets/signal_flow.png?raw=true)
+![](https://github.com/bemasher/rtlamr/blob/master/assets/signal_flow.png?raw=true)
 
 ## Data Acquisition
 There are two methods to get data from an rtl-sdr dongle, directly with librtlsdr and via tcp with the `rtl_tcp` spectrum server. Using librtlsdr requires the use of cgo which prevents cross-compilation; `rtl_tcp` is used instead. This has the added benefit of allowing the receiver to be somewhere other than the system running `rtlamr`.
@@ -6,13 +6,13 @@ There are two methods to get data from an rtl-sdr dongle, directly with librtlsd
 ## Demodulation
 The ERT protocol is an on-off keyed manchester-coded signal transmitted at bit-rate of 32.768kbps. On-off keying is a type of amplitude shift keying. Individual symbols are represented as either a carrier of fixed amplitude or no transmission at all.
 
-![](https://github.com/bemasher/rtlamr/blob/master/docs/assets/magnitude.png?raw=true)
+![](https://github.com/bemasher/rtlamr/blob/master/assets/magnitude.png?raw=true)
 
 **Top:** Real component of complex signal. **Bottom:** Magnitude of complex signal. **Note:** Signal is truncated to show detail.
 
 The signal is made up of interleaved in-phase and quadrature samples, 8-bits per component. The amplitude of each sample is:
 
-![](https://latex.codecogs.com/svg.latex?%5Clarge%20%5Cvert%20z%5Cvert%20%3D%20%5Csqrt%7B%5CRe%28z%29%5E2%20&plus;%20%5CIm%28z%29%5E2%7D)
+![](https://raw.githubusercontent.com/bemasher/rtlamr/master/assets/complex_magnitude.svg)
 
 To meet performance requirements the magnitude computation is done using a pre-computed lookup table which maps all possible 8-bit values to their floating-point squares. Calculating the magnitude using the lookup table then only involves two lookups, one addition and one square-root.
 
