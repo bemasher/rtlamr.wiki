@@ -1,4 +1,4 @@
-Welcome to the rtlamr wiki!
+Welcome to the rtlamr wiki! This living document is intended to replace this repository's github page.
 
 For more information about the protocol, have a look at this page: [Protocol](https://github.com/bemasher/rtlamr/wiki/Protocol)
 
