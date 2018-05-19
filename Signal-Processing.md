@@ -19,15 +19,15 @@ To meet performance requirements the magnitude computation is done using a pre-c
 ## Filtering
 Filtering is required for later bit decision. The ideal filter kernel for a square-wave signal is known as a boxcar and is essentially a moving average. Due to the signal being manchester coded the ideal filter is a step function. Manchester coding mixes data with a clock signal to allow for synchronization and clock recovery while decoding as well as reducing any DC offset that would be present due to content of the data. The symbol length [[N]] is determined by the sampling rate [[F_s]] of the receiver and the data rate [[R]] of the signal.
 
-![](https://latex.codecogs.com/svg.latex?%5Clarge%20N%20%3D%20%5Cfrac%7BF_s%7D%7BR%7D)
+![](https://raw.githubusercontent.com/bemasher/rtlamr/master/assets/symbol_length.svg?sanitize=true)
 
 The maximum sample rate without any sample loss is between 2.4 and 2.56 MHz. To simplify decoding we determine the sample rate from integral symbol lengths. From librtlsdr, the sample rate must satisfy one of two conditions:
 
-![](https://latex.codecogs.com/svg.latex?%5Clarge%20%5Cbegin%7Baligned%7D%20225%5Ctext%7BkHz%7D%20%5Clt%20%5C%2C%20%26F_s%20%5Cle%20300%5Ctext%7BkHz%7D%20%5C%5C%20900%5Ctext%7BkHz%7D%20%5Clt%20%5C%2C%20%26F_s%20%5Cle%203.2%5Ctext%7BMHz%7D%20%5C%5C%20%5Cend%7Baligned%7D)
+![](https://raw.githubusercontent.com/bemasher/rtlamr/master/assets/sample_rate.svg?sanitize=true)
 
 From this we can determine all of the valid symbol lengths and their corresponding sample rates. More info [here](https://github.com/bemasher/rtlamr/blob/master/help.md). Filtering can be implemented efficiently by computing the cumulative sum of each sample block and calculating the difference between a pair of subtractions:
 
-![](https://latex.codecogs.com/svg.latex?%5Clarge%20%5Cbegin%7Baligned%7D%20%5Cmathbf%7BM%7D_i%20%26%3D%20%5Csum_%7Bj%3Di%7D%5E%7Bi&plus;N%7D%20%5Cmathbf%7BS%7D_j%20-%20%5Cmathbf%7BS%7D_%7Bj&plus;N%7D%20%5C%5C%20%26%3D%20%28%5Cmathbf%7BC%7D_%7Bi&plus;N%7D%20-%20%5Cmathbf%7BC%7D_i%29%20-%20%28%5Cmathbf%7BC%7D_%7Bi&plus;2N%7D%20-%20%5Cmathbf%7BC%7D_%7Bi&plus;N%7D%29%20%5C%5C%20%26%3D%202%5Cmathbf%7BC%7D_%7Bi&plus;N%7D-%5Cmathbf%7BC%7D_%7Bi&plus;2%20N%7D-%5Cmathbf%7BC%7D_i%20%5Cend%7Baligned%7D)
+![](https://raw.githubusercontent.com/bemasher/rtlamr/master/assets/filter.svg?sanitize=true)
 
 Where **M** is the filtered signal, **S** is the sample vector, **N** is the symbol length and **C** is the cumulative or prefix sum of the signal.
 
