@@ -1,5 +1,5 @@
+## Command Line Flags
 To print available command line flags, defaults and descriptions run: `rtlamr -h`
-
 ```
 Usage of rtlamr:
   -duration=0s: time to run for, 0 for infinite, ex. 1h5m10s
@@ -7,7 +7,7 @@ Usage of rtlamr:
   -filtertype=: display only messages matching a type in a comma-separated list of types.
   -format=plain: decoded message output format: plain, csv, json, or xml
   -msgtype=scm: message type to receive: scm, scm+, idm, r900 and r900bcd
-  -samplefile=NUL: raw signal dump file
+  -samplefile=/dev/null: raw signal dump file
   -single=false: one shot execution, if used with -filterid, will wait for exactly one packet from each meter id
   -symbollength=72: symbol length in samples (8, 32, 40, 48, 56, 64, 72, 80, 88, 96)
   -unique=false: suppress duplicate messages from each meter
@@ -28,3 +28,15 @@ rtltcp specific:
   -tunergainmode=false: enable/disable tuner gain
   -tunerxtalfreq=0: set tuner xtal frequency
 ```
+
+## Environment Variables
+For ease of use with various process management systems, flags can be overridden with environment variables. Environment variables have the form `RTLAMR_FLAGNAME` where `FLAGNAME` is the flag's name in upper case.
+
+If an environment variable and command line flag are specified simultaneously, the command line flag takes precedence. For example using the `-msgtype` flag:
+
+| Environment Variable | Command Line Flag | Resulting Value |
+| -------------------- | ----------------- | --------------- |
+| None                 | None              | scm             |
+| RLTAMR_MSGTYPE=idm   | None              | idm             |
+| None                 | -msgtype=idm      | idm             |
+| RTLAMR_MSGTYPE=idm   | -msgtype=r900     | r900            |
