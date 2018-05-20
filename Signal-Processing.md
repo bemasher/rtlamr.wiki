@@ -57,7 +57,7 @@ Where **M** is the filtered signal, **S** is the sample vector, **N** is the sym
 
 <p>
     <div width="100%" align="center">
-        <img src="https://github.com/bemasher/rtlamr/blob/master/docs/assets/filter.png?raw=true"></img>
+        <img src="https://github.com/bemasher/rtlamr/blob/master/assets/filter.png?raw=true"></img>
     </div>
 </p>
 
@@ -68,7 +68,7 @@ The bit decision in this particular case is extremely simple. The symmetry of th
 
 <p>
     <div width="100%" align="center">
-        <img src="https://github.com/bemasher/rtlamr/blob/master/docs/assets/quantized.png?raw=true"></img>
+        <img src="https://github.com/bemasher/rtlamr/blob/master/assets/quantized.png?raw=true"></img>
     </div>
 </p>
 
