@@ -24,7 +24,7 @@ A 16 byte message containing total consumption information for a single meter.
 | Endpoint ID     | 4      |        |                                                                      |
 | Consumption     | 4      |        | Total power consumed.                                                |
 | Tamper          | 2      |        |                                                                      |
-| Packet Checksum | 2      |        |                                                                      |
+| Packet Checksum | 2      |        | CRC-16-CCITT of packet starting at Protocol ID.                      |
 
 ## Interval Data Message (IDM)
 A 92 byte message containing differential consumption intervals.
