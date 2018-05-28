@@ -6,8 +6,8 @@ Usage of rtlamr:
   -filterid=: display only messages matching an id in a comma-separated list of ids.
   -filtertype=: display only messages matching a type in a comma-separated list of types.
   -format=plain: decoded message output format: plain, csv, json, or xml
-  -msgtype=scm: message type to receive: scm, scm+, idm, r900 and r900bcd
-  -samplefile=/dev/null: raw signal dump file
+  -msgtype=scm: comma-separated list of message types to receive: all, scm, scm+, idm, netidm, r900 and r900bcd
+  -samplefile=NUL: raw signal dump file
   -single=false: one shot execution, if used with -filterid, will wait for exactly one packet from each meter id
   -symbollength=72: symbol length in samples (8, 32, 40, 48, 56, 64, 72, 80, 88, 96)
   -unique=false: suppress duplicate messages from each meter
