@@ -37,6 +37,6 @@ If an environment variable and command line flag are specified simultaneously, t
 | Environment Variable | Command Line Flag | Resulting Value |
 | -------------------- | ----------------- | --------------- |
 | None                 | None              | scm             |
-| RLTAMR_MSGTYPE=idm   | None              | idm             |
+| RTLAMR_MSGTYPE=idm   | None              | idm             |
 | None                 | -msgtype=idm      | idm             |
 | RTLAMR_MSGTYPE=idm   | -msgtype=r900     | r900            |
