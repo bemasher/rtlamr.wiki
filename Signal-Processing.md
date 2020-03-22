@@ -45,7 +45,7 @@ The maximum sample rate without any sample loss is between 2.4 and 2.56 MHz. To 
     </div>
 </p>
 
-From this we can determine all of the valid symbol lengths and their corresponding sample rates. More info [here](https://github.com/bemasher/rtlamr/blob/master/help.md). Filtering can be implemented efficiently by computing the cumulative sum of each sample block and calculating the difference between a pair of subtractions:
+From this we can determine all of the valid symbol lengths and their corresponding sample rates. Filtering can be implemented efficiently by computing the cumulative sum of each sample block and calculating the difference between a pair of subtractions:
 
 <p>
     <div width="100%" align="center">
@@ -64,7 +64,7 @@ Where **M** is the filtered signal, **S** is the sample vector, **N** is the sym
 **Top:** Ideal filter kernel for Manchester coded signals. **Bottom:** Filtered signal. **Note:** Signal is truncated to show detail.
 
 ## Bit Decision
-The bit decision in this particular case is extremely simple. The symmetry of the filter kernel produces a signal with no DC offset, positive peaks represent a falling edge and negative peaks a rising edge. This applies at all points in the filtered signal so the bit value is only dependent on the sign of each sample.
+The bit decision in this particular case is simple: look at the sign bit. The symmetry of the filter kernel produces a signal with no DC offset, positive peaks represent a falling edge and negative peaks a rising edge. This applies at all points in the filtered signal so the bit value is only dependent on the sign of each sample.
 
 <p>
     <div width="100%" align="center">
