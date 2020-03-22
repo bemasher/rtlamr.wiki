@@ -1,3 +1,13 @@
+Based on FCC applications and several user manuals, meters typically have the following ERT Types according to their commodity:
+
+ * Electric: 04, 05, 07, 08
+ * Gas: 02, 09, 12
+ * Water: 11, 13
+
+The make and model of the meter does not necessarily match the make and model of the transceiver. They are often mixed-and-matched and re-branded, so don't count on your meter exactly matching a meter in the table below. When in doubt, try listening with rtlamr on several different frequencies between 902 to 928 MHz.
+
+The information below is found in various FCC filings and installation manuals:
+
 | URL                        | Manufacturer | Model Name         | Commodity | ERT Type | Lower (MHz) | Upper (MHz) | 
 |----------------------------|--------------|--------------------|-----------|---------:|------------:|------------:|
 | &nbsp;                     | Itron        | 40EN               | Electric  | 5        | &nbsp;      | &nbsp;      | 
